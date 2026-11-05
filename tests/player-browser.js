@@ -23,7 +23,7 @@ customElements.define('ha-icon', class extends HTMLElement {static get observedA
  player.attributes.media_position=1100;card.hass=data;
  assert(q('.card')===original && q('.title-logo')===logo,'Position updates preserve card and images');
  const form=card.constructor.getConfigForm();
- assert(form.schema.some(s=>s.name==='show_player'&&s.default===false),'Visual editor optional switch');
+ assert(form.schema.some(s=>s.name==='show_player'&&s.default===true),'Visual editor optional switch');
  let invalid=false;try{form.assertConfig({show_player:'yes'});}catch{invalid=true;}assert(invalid,'Invalid player option rejected');
  for(const action of ['previous','stop','toggle','next']) await card._playerCommand(action);
  assert(calls.map(c=>c[1]).join(',')==='media_previous_track,media_stop,media_play,media_next_track','All commands routed through HA');
@@ -50,7 +50,7 @@ customElements.define('ha-icon', class extends HTMLElement {static get observedA
   assert(Math.abs((b.left+b.width/2)-(p.left+p.width/2))<1,'Centered controls at '+width);
   assert(elapsed.right<=b.left+1 && b.right<=remaining.left+1,'Times and controls do not overlap at '+width);
   assert(Math.abs(progress.width-p.width)<1&&Math.abs(progress.bottom-p.bottom)<1,'Progress covers lower separator at '+width);
-  assert(rect('.title-logo').width<=rect('.card').width/2+1,'Title image within half card at '+width);
+  assert(rect('.title-logo').width<=rect('.card').width/3+1,'Title image within third card at '+width);
   assert(q('.card').scrollWidth<=q('.card').clientWidth,'No horizontal overflow at '+width);
  }
  host.style.setProperty('--accent-color','#ff9800');assert(getComputedStyle(q('progress')).color==='rgb(255, 152, 0)','HA accent color inherited');

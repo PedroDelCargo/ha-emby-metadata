@@ -34,6 +34,6 @@ const calls=[];card._hass={states:{'sensor.movie':{attributes:{media_player_enti
  player.attributes.supported_features=4096;card._updatePlayer();card._hass.callService=async()=>{throw Error('failure');};await card._playerCommand('stop');assert.equal(nodes['.player-error'].hidden,false);
  player.state='unavailable';card._updatePlayer();assert.equal(nodes['.player-elapsed'].textContent,'—');assert(nodes['[data-player-action="stop"]'].disabled);
  delete card._hass.states['media_player.renamed'];card._updatePlayer();assert(slot.hidden);card._hass.states['media_player.renamed']=player;card._config.show_player=false;card._updatePlayer();assert(slot.hidden);
- const form=Card.getConfigForm();assert(form.schema.find(s=>s.name==='show_player').default===false);assert.throws(()=>form.assertConfig({show_player:'yes'}));
+ const form=Card.getConfigForm();assert(form.schema.find(s=>s.name==='show_player').default===true);assert.throws(()=>form.assertConfig({show_player:'yes'}));
  console.log('Player unit checks passed: routing, capabilities, visibility, time, failure, default and schema.');
 })().catch(e=>{console.error(e);process.exitCode=1;});
