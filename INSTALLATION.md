@@ -50,9 +50,9 @@ Captures réelles de Home Assistant sur mobile et tablette. Les exemples utilise
 
 ## Installation
 
-### Installer depuis HACS (recommandé)
+### Installer depuis le Marketplace Home Assistant (recommandé)
 
-1. Ouvrez **HACS** dans Home Assistant et recherchez **Emby Metadata**.
+1. Ouvrez **Paramètres → Marketplace** dans Home Assistant et recherchez **Emby Metadata**.
 2. Ouvrez l’intégration et téléchargez-la.
 3. Redémarrez Home Assistant, puis configurez votre lecteur comme indiqué ci-dessous.
 
@@ -69,7 +69,7 @@ Si le lecteur n’apparaît pas, lancez brièvement une lecture, puis revenez à
 3. La ressource de la carte est enregistrée automatiquement lorsque les ressources sont gérées par l’interface. Rechargez le navigateur après le redémarrage. Pour les ressources gérées en YAML, ajoutez cette URL comme **module JavaScript** :
 
 ```text
-/api/emby_metadata/emby-metadata-card.js?v=2.0.0
+/api/emby_metadata/emby-metadata-card.js?v=2.1.0
 ```
 
 En mode stockage, l’intégration crée ou met à jour sa ressource et supprime les doublons correspondant exactement à son adresse. Les entrées manuelles existantes à cette adresse sont réutilisées. Les autres URL ne sont pas modifiées. Les ressources YAML nécessitent toujours une mise à jour manuelle, avec la même URL et `type: module`. Supprimer ou recharger un client Emby conserve la ressource partagée de la carte.
@@ -96,14 +96,14 @@ show_video: true
 show_audio: true
 show_subtitles: true
 show_cast: true
-show_player: false
+show_player: true
 ```
 
 Remplacez l’entité de l’exemple par votre capteur. Ces options sont aussi disponibles dans l’éditeur visuel. L’affiche concerne la présentation horizontale. Les sections vides sont masquées. Les titres, synopsis, genres et rôles restent dans la langue fournie par Emby.
 
 ### Lecteur facultatif
 
-Activez **Afficher le lecteur et la progression** dans l’éditeur visuel (`show_player: true` en YAML). Cette option est désactivée par défaut, y compris après une mise à jour. Les configurations de cartes existantes continuent de fonctionner.
+Activez **Afficher le lecteur et la progression** dans l’éditeur visuel (`show_player: true` en YAML). Cette option est activée par défaut pour les nouvelles cartes. Les cartes existantes conservent leur réglage ; celles créées avant ce changement sans option `show_player` restent sans commandes de lecture.
 
 L’intégration native **Emby** doit fournir une entité `media_player` correspondante dans Home Assistant. Emby Metadata l’associe automatiquement grâce à l’identifiant du client Emby, même si l’entité a été renommée. Aucune sélection supplémentaire n’est nécessaire. Sans entité correspondante, le bloc lecteur est masqué ; les métadonnées et les images continuent de fonctionner indépendamment.
 

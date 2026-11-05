@@ -50,9 +50,9 @@ Real screenshots from Home Assistant on mobile and tablet. The examples use the 
 
 ## Installation
 
-### Install through HACS (recommended)
+### Install through the Home Assistant Marketplace (recommended)
 
-1. Open **HACS** in Home Assistant and search for **Emby Metadata**.
+1. Open **Settings → Marketplace** in Home Assistant and search for **Emby Metadata**.
 2. Open the integration and download it.
 3. Restart Home Assistant, then configure your player as described below.
 
@@ -69,7 +69,7 @@ If the player is missing, start playback briefly, then go back to the server con
 3. The card resource is registered automatically when resources are managed through the UI. Reload the browser after restarting. For YAML-managed resources, add this URL as a **JavaScript module**:
 
 ```text
-/api/emby_metadata/emby-metadata-card.js?v=2.0.0
+/api/emby_metadata/emby-metadata-card.js?v=2.1.0
 ```
 
 In storage mode, the integration creates or updates its resource and removes duplicate entries for its exact endpoint. Existing manual entries at that endpoint are reused. Other URLs are left untouched. YAML resources still require manual updates, using the same URL and `type: module`. Removing or reloading an Emby client keeps the shared card resource.
@@ -96,14 +96,14 @@ show_video: true
 show_audio: true
 show_subtitles: true
 show_cast: true
-show_player: false
+show_player: true
 ```
 
 Replace the example entity with your sensor. These options are also available in the visual editor. Poster display applies to horizontal layout. Empty sections are hidden. Media titles, plots, genres and roles remain in the language provided by Emby.
 
 ### Optional player
 
-Enable **Show player controls and progress** in the visual card editor (`show_player: true` in YAML). This option is off by default, including after an upgrade. Existing card configurations continue to work.
+Enable **Show player controls and progress** in the visual card editor (`show_player: true` in YAML). New cards enable this option by default. Existing cards keep their current setting; cards created before this change without a `show_player` setting remain without playback controls.
 
 The built-in **Emby** integration must provide a matching `media_player` entity in Home Assistant. Emby Metadata links it automatically using the Emby client identifier, including when the entity has been renamed. No extra player selection is needed. If no matching entity exists, the player block is hidden; metadata and images still work independently.
 

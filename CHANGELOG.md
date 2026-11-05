@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 — 2026-11-05
+
+- Limit title artwork to one third of the card width.
+- Enable playback controls by default for new cards while preserving existing saved settings.
+- Update user guides for the Home Assistant Marketplace in English and French.
+
 ## 2.0.0 — 2026-10-23
 
 - Add optional Previous, Stop, Play/Pause and Next controls, automatically linked to the matching native Home Assistant Emby player.
