@@ -1,18 +1,1 @@
-{
-  "domain": "emby_metadata",
-  "name": "Emby Metadata",
-  "codeowners": [
-    "@PedroDelCargo"
-  ],
-  "config_flow": true,
-  "dependencies": [
-    "http",
-    "lovelace"
-  ],
-  "documentation": "https://github.com/PedroDelCargo/ha-emby-metadata",
-  "integration_type": "hub",
-  "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/PedroDelCargo/ha-emby-metadata/issues",
-  "requirements": [],
-  "version": "2.0.0"
-}
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^ÃBˆ™ÛXZ[ˆˆ™[XWÛY]Y]H‹Bˆ›˜[YHˆ‘[XHY]Y]H‹Bˆ˜ÛÙ[İÛ™\œÈˆÃBˆY›Ñ[Ø\™ÛÈƒBˆKBˆ˜ÛÛ™šY×Ù›İÈˆYKBˆ™\[™[˜ÚY\ÈˆÃBˆš‹Bˆ›İ™[XÙHƒBˆKBˆ™Øİ[Y[][ÛˆˆšÎ‹ËÙÚ]X‹˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]H‹Bˆš[YÜ˜][Û—İ\HˆšXˆ‹Bˆš[İØÛ\ÜÈˆ›ØØ[ÜÛ[™È‹Bˆš\ÜİYWİ˜XÚÙ\ˆˆšÎ‹ËÙÚ]X‹˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÚ\ÜİY\È‹Bˆœ™\]Z\™[Y[Èˆ×KBˆ™\œÚ[ÛˆˆŒ‹Œ‹ŒƒBŸCB

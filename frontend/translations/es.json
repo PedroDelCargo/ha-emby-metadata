@@ -1,37 +1,1 @@
-{
-  "entity": "Entidad de Emby",
-  "show_poster": "Mostrar el pÃ³ster en la disposiciÃ³n horizontal",
-  "technical": "InformaciÃ³n tÃ©cnica",
-  "show_video": "Mostrar informaciÃ³n de vÃ­deo",
-  "show_audio": "Mostrar informaciÃ³n de audio",
-  "show_subtitles": "Mostrar informaciÃ³n de subtÃ­tulos",
-  "show_cast": "Mostrar direcciÃ³n y reparto",
-  "invalid_entity": "La entidad debe ser un identificador de texto.",
-  "invalid_boolean": "{key} debe ser un valor booleano.",
-  "required_entity": "Emby Metadata Card requiere una entidad.",
-  "video": "VÃ­deo",
-  "audio": "Audio",
-  "subtitles": "SubtÃ­tulos",
-  "forced": "Forzados",
-  "hearing_impaired": "SDH",
-  "director": "DirecciÃ³n",
-  "cast": "Reparto y equipo",
-  "show_more": "Mostrar mÃ¡s",
-  "show_less": "Mostrar menos",
-  "missing_entity": "Entidad no encontrada",
-  "idle": "No hay nada en reproducciÃ³n",
-  "hours": "h",
-  "minutes": "min",
-  "channels": "canales",
-  "mono": "Mono",
-  "show_player": "Mostrar controles y progreso",
-  "playback_progress": "Progreso de reproducciÃ³n",
-  "elapsed_time": "Tiempo transcurrido",
-  "remaining_time": "Tiempo restante",
-  "previous_track": "Anterior",
-  "stop": "Detener",
-  "pause": "Pausa",
-  "play": "Reproducir",
-  "next_track": "Siguiente",
-  "player_command_failed": "El comando ha fallado. IntÃ©ntalo de nuevo."
-}
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^ÃBˆ™[]Hˆ‘[YYH[XH‹BˆœÚİ×ÜÜİ\ˆˆ“[Üİ˜\ˆ[0ìÜİ\ˆ[ˆH\ÜÜÚXÚpìÛˆÜš^›Û[‹BˆXÚšXØ[ˆ’[™›Ü›XXÚpìÛˆ0êXÛšXØH‹BˆœÚİ×İšY[Èˆ“[Üİ˜\ˆ[™›Ü›XXÚpìÛˆH°ëY[È‹BˆœÚİ×Ø]Y[Èˆ“[Üİ˜\ˆ[™›Ü›XXÚpìÛˆH]Y[È‹BˆœÚİ×ÜİX]\Èˆ“[Üİ˜\ˆ[™›Ü›XXÚpìÛˆHİX0ë][ÜÈ‹BˆœÚİ×ØØ\İˆ“[Üİ˜\ˆ\™XØÚpìÛˆH™\\È‹Bˆš[˜[YÙ[]Hˆ“H[YYX™HÙ\ˆ[ˆY[YšXØYÜˆH^Ëˆ‹Bˆš[˜[YØ›ÛÛX[ˆˆÚÙ^_HX™HÙ\ˆ[ˆ˜[Üˆ›ÛÛX[›Ëˆ‹Bˆœ™\]Z\™YÙ[]Hˆ‘[XHY]Y]HØ\™™\]ZY\™H[˜H[YYˆ‹BˆšY[Èˆ•°ëY[È‹Bˆ˜]Y[Èˆ]Y[È‹BˆœİX]\Èˆ”İX0ë][ÜÈ‹Bˆ™›Ü˜ÙYˆ‘›Ü˜YÜÈ‹BˆšX\š[™×Ú[\Z\™Yˆ”Ñ‹Bˆ™\™XİÜˆˆ‘\™XØÚpìÛˆ‹Bˆ˜Ø\İˆ”™\\ÈH\]Z\È‹BˆœÚİ×Û[Ü™Hˆ“[Üİ˜\ˆpè\È‹BˆœÚİ×Û\ÜÈˆ“[Üİ˜\ˆY[›ÜÈ‹Bˆ›Z\ÜÚ[™×Ù[]Hˆ‘[YY›È[˜ÛÛ˜YH‹BˆšYHˆ“›È^H˜YH[ˆ™\›ÙXØÚpìÛˆ‹Bˆšİ\œÈˆš‹Bˆ›Z[]\Èˆ›Z[ˆ‹Bˆ˜Ú[›™[Èˆ˜Ø[˜[\È‹Bˆ›[Û›Èˆ“[Û›È‹BˆœÚİ×Ü^Y\ˆˆ“[Üİ˜\ˆÛÛ›Û\ÈH›ÙÜ™\ÛÈ‹Bˆœ^X˜XÚ×Ü›ÙÜ™\ÜÈˆ”›ÙÜ™\ÛÈH™\›ÙXØÚpìÛˆ‹Bˆ™[\ÙYİ[YHˆ•Y[\È˜[œØİ\œšYÈ‹Bˆœ™[XZ[š[™×İ[YHˆ•Y[\È™\İ[H‹Bˆ™\İ[X]YÙ[™ˆ•\›Z[˜HH\Èİ[Y_H‹Bˆœ™]š[İ\×İ˜XÚÈˆ[\š[Üˆ‹BˆœİÜˆ‘][™\ˆ‹Bˆœ]\ÙHˆ”]\ØH‹Bˆœ^Hˆ”™\›ÙXÚ\ˆ‹Bˆ›™^İ˜XÚÈˆ”ÚYİZY[H‹Bˆœ^Y\—ØÛÛ[X[™Ù˜Z[Yˆ‘[ÛÛX[™ÈH˜[YËˆ[0ê[[ÈHY]›ËˆƒBŸCB
