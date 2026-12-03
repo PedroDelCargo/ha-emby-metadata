@@ -1,1 +1,38 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^ÃBˆ™[]Hˆ‘[]0êH[XH‹BˆœÚİ×ÜÜİ\ˆˆY™šXÚ\ˆHÜİ\ˆ[ˆ[ÙHÜš^›Û[‹BˆXÚšXØ[ˆ’[™›Ü›X][ÛœÈXÚš\]Y\È‹BˆœÚİ×İšY[ÈˆY™šXÚ\ˆHšY0ê[È‹BˆœÚİ×Ø]Y[ÈˆY™šXÚ\ˆ8 &X]Y[È‹BˆœÚİ×ÜİX]\ÈˆY™šXÚ\ˆ\ÈÛİ\Ë]]™\È‹BˆœÚİ×ØØ\İˆY™šXÚ\ˆH°êX[\Ø]]\ˆ]\ÈXİ]\œÈ‹Bˆš[˜[YÙ[]Hˆ“8 &Y[]0êHÚ]0ê™H[ˆY[YšX[^Kˆ‹Bˆš[˜[YØ›ÛÛX[ˆˆÚÙ^_HÚ]0ê™H[ˆ›ÛÛ0êY[‹ˆ‹Bˆœ™\]Z\™YÙ[]Hˆ“HØ\H[XHY]Y]H°êXÙ\ÜÚ]H[™H[]0êKˆ‹BˆšY[Èˆ•šY0ê[È‹Bˆ˜]Y[Èˆ]Y[È‹BˆœİX]\Èˆ”Ûİ\Ë]]™\È‹Bˆ™›Ü˜ÙYˆ‘›Ü˜ğêH‹BˆšX\š[™×Ú[\Z\™Yˆ”ÓH‹Bˆ™\™XİÜˆˆ”°êX[\Ø]]\ˆ‹Bˆ˜Ø\İˆ‘\İšX][Ûˆ‹BˆœÚİ×Û[Ü™HˆY™šXÚ\ˆ\È‹BˆœÚİ×Û\ÜÈˆ”°êYZ\™H‹Bˆ›Z\ÜÚ[™×Ù[]Hˆ‘[]0êH[›İ]˜X›H‹BˆšYHˆ]Xİ[ˆÛÛ[H[ˆXİ\™H‹Bˆšİ\œÈˆš‹Bˆ›Z[]\Èˆ›Z[ˆ‹Bˆ˜Ú[›™[Èˆ˜Ø[‹ˆ‹Bˆ›[Û›Èˆ“[Û›È‹BˆœÚİ×Ü^Y\ˆˆY™šXÚ\ˆHXİ]\ˆ]H›ÙÜ™\ÜÚ[Ûˆ‹Bˆœ^X˜XÚ×Ü›ÙÜ™\ÜÈˆ”›ÙÜ™\ÜÚ[ÛˆHHXİ\™H‹Bˆ™[\ÙYİ[YHˆ•[\È0êXÛİ[0êH‹Bˆœ™[XZ[š[™×İ[YHˆ•[\È™\İ[‹Bˆ™\İ[X]YÙ[™ˆ‘š[ˆ0èİ[Y_H‹Bˆœ™]š[İ\×İ˜XÚÈˆ”°êXğêY[‹BˆœİÜˆ\œ°ê\ˆ‹Bˆœ]\ÙHˆ”]\ÙH‹Bˆœ^Hˆ“Xİ\™H‹Bˆ›™^İ˜XÚÈˆ”İZ]˜[‹Bˆœ^Y\—ØÛÛ[X[™Ù˜Z[Yˆ“HÛÛ[X[™HH0êXÚİpêKˆ°êY\ÜØ^Y^‹ˆƒBŸCB
+{
+  "entity": "EntitÃ© Emby",
+  "show_poster": "Afficher le poster en mode horizontal",
+  "technical": "Informations techniques",
+  "show_video": "Afficher la vidÃ©o",
+  "show_audio": "Afficher lâ€™audio",
+  "show_subtitles": "Afficher les sous-titres",
+  "show_cast": "Afficher le rÃ©alisateur et les acteurs",
+  "invalid_entity": "Lâ€™entitÃ© doit Ãªtre un identifiant texte.",
+  "invalid_boolean": "{key} doit Ãªtre un boolÃ©en.",
+  "required_entity": "La carte Emby Metadata nÃ©cessite une entitÃ©.",
+  "video": "VidÃ©o",
+  "audio": "Audio",
+  "subtitles": "Sous-titres",
+  "forced": "ForcÃ©",
+  "hearing_impaired": "SM",
+  "director": "RÃ©alisateur",
+  "cast": "Distribution",
+  "show_more": "Afficher plus",
+  "show_less": "RÃ©duire",
+  "missing_entity": "EntitÃ© introuvable",
+  "idle": "Aucun contenu en lecture",
+  "hours": "h",
+  "minutes": "min",
+  "channels": "can.",
+  "mono": "Mono",
+  "show_player": "Afficher le lecteur et la progression",
+  "playback_progress": "Progression de la lecture",
+  "elapsed_time": "Temps Ã©coulÃ©",
+  "remaining_time": "Temps restant",
+  "estimated_end": "Fin Ã  {time}",
+  "previous_track": "PrÃ©cÃ©dent",
+  "stop": "ArrÃªter",
+  "pause": "Pause",
+  "play": "Lecture",
+  "next_track": "Suivant",
+  "player_command_failed": "La commande a Ã©chouÃ©. RÃ©essayez."
+}

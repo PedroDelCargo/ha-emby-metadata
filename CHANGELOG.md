@@ -1,2 +1,84 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈÚ[™Ù[ÙÃBƒBˆÈÈ‹Œ‹Œ8 %Œ‹LL‹LÃBƒB‹HÚİÈHØØ[^™Y\İ[X]Y^X˜XÚÈš[š\Ú[YH™\ÚYHHİ[[[YK[YÛ™YÚ]H™[XZ[š[™Ë][YH\Ü^KƒB‹HÙY\H\İ[X]Hİ\œ™[ØØ[HÚ[H^Z[™ÈÜˆ]\ÙYÚ]İ]Y][Û˜[[XH™\]Y\İËƒB‹H[Z]]H\ÛÜšÈÈÌ	HÙˆHØ\™ÚYƒBƒBˆÈÈ‹ŒKŒ8 %Œ‹LLKLCBƒB‹H[Z]]H\ÛÜšÈÈÛ™H\™ÙˆHØ\™ÚYƒB‹H[˜X›H^X˜XÚÈÛÛ›ÛÈHY˜][›Üˆ™]ÈØ\™ÈÚ[H™\Ù\š[™È^\İ[™ÈØ]™YÙ][™ÜËƒB‹H\]H\Ù\ˆİZY\È›ÜˆHÛYH\ÜÚ\İ[X\šÙ]XÙH[ˆ[™Û\Ú[™œ™[˜ÚƒBƒBˆÈÈ‹ŒŒ8 %Œ‹LLLŒÃBƒB‹HYÜ[Û˜[™]š[İ\ËİÜ^KÔ]\ÙH[™™^ÛÛ›ÛË]]ÛX]XØ[H[šÙYÈHX]Ú[™È˜]]™HÛYH\ÜÚ\İ[[XH^Y\‹ƒB‹HÚİÈ[\ÙY[™™[XZ[š[™È[YHÚ]ØØ[HÛ[ÛİY›ÙÜ™\ÜÈ[™›ÈY][Û˜[[XHÛ[™ËƒB‹HÙY\HØ[YH^Y\ˆ^[İ]Ûˆ[Øš[H[™X›]Ú]›ÙÜ™\ÜÈ[ˆH[YHXØÙ[ÛÛÜ‹ƒB‹H[İ™HH˜][™ÈÈHÜšYÚ™]Z[ˆ[[YHÛˆHY[™[Z]]H\ÛÜšÈÈ[ˆHØ\™ÚYƒB‹HÛÛ\XİHš\İX[Ø\™Y]Üˆ[™XÙHH^Y\ˆÜ[Ûˆ[[YYX][HY\ˆH[]KƒB‹HY™]È[Øš[H[™X›]ØÜ™Y[œÚİÈ[™^Y\ˆ[œİXİ[ÛœÈ[ˆ[™Û\Ú[™œ™[˜ÚƒB‹H^\İ[™ÈØ\™ÛÛ™šYİ\˜][ÛœÈ™[XZ[ˆÛÛ\]X›NÈ^X˜XÚÈÛÛ›ÛÈ\™H\ØX›YHY˜][ƒBƒBˆÈÈKŒ‹ŒMH8 %Œ‹LLLŒCBƒB‹HXZÙH[œİ[][Ûˆœ›ÛHHY˜][PÔÈØ][ÙÈH™XÛÛ[Y[™YY]ÙƒB‹H™]Z[ˆX[X[[œİ[][Ûˆ\È[ˆ[\›˜]]™H[™™[[İ™Hİ]]Yİ\İÛK\™\ÜÚ]ÜH[™[™[™Ë\™]šY]È[œİXİ[ÛœËƒB‹H[YÜ˜][Ûˆ[™Ø\™™Z]š[Üˆ\™H[˜Ú[™ÙYƒBƒBˆÈÈKŒ‹ŒM8 %Œ‹LLLLÃBƒB‹HÚXÚÈÛÛ›™XİYYHÛY[È]™\HHÙXÛÛ™ÈHY˜][[œİXYÙˆÌƒB‹HY]™H\‹XÛY[Ü[ÛœÈ›ÜˆYK^Z[™ËÜ]\ÙY[™XœÙ[[\˜[È
-x $ÌÌÙXÛÛ™ÊKƒB‹HÚ\™HÙ\ÜÚ[ÛˆÛ[™È›ÜˆÛY[ÈÚ]HØ[YHÙ\™\ˆY™\ÜÈ[™THÙ^K\Ú[™ÈHÚÜ\İ™\]Z\™Y[\˜[ƒB‹H™]Z[ˆY]Y]KÚ[XYÙHØXÚ[™È[™[˜Ú[™ÙYY]Hİ\™\ÜÚ[ÛÈ[Z]ÛÛ˜İ\œ™[Y]Y]H™\]Y\İÈ\ˆÙ\™\‹ƒB‹H˜[œÛ]HÜ[ÛœÈ[È[™Û\Úœ™[˜ÚÙ\›X[ˆ[™Ü[š\ÚƒBƒBˆÈÈKŒ‹ŒLÈ8 %Œ‹LLLCBƒB‹H[YÛˆH[™Û\Ú[™œ™[˜ÚİZY\Ë[˜ÛY[™ÈØÜ™Y[œÚİÈ[™ÛÛ™šYİ\˜][Ûˆ^[\\ËƒB‹H^Z[ˆ]H[™YØ\™\ÈÜ[Û˜[[™Øİ[Y[İ\İÛH\Ú›Ø\™È\Ú[™ÈXXÚÛY[8 &\ÈÙ[œÛÜˆ[™[XYÙH[]Y\ËƒB‹HÚ[\YH™\Ù[][Ûˆ[™ÛÛ\]Xš[]H[™›Ü›X][ÛÈY[™İXYÙH˜]šYØ][Ûˆ[šÜËƒB‹H›ÈÚ[™Ù\ÈÈ[YÜ˜][ÛˆÜˆØ\™™Z]š[Ü‹ƒBƒBˆÈÈKŒ‹ŒLˆ8 %Œ‹LLLCBƒB‹HÛÛ\XİØÜ™Y[œÚİ™]šY]ÜÈÚ][šÜÈÈ[\Ú^™HÜšYÚ[˜[È[ˆH‘PQQKƒB‹HÛX[\ˆ[›ÙXİÜHÙÛËƒB‹HØ\™\X\˜[˜ÙH[™[YÜ˜][Ûˆ™Z]š[Üˆ[˜Ú[™ÙYœ›ÛHŒKŒ‹ŒLKƒBƒBˆÈÈKŒ‹ŒLH0è¸ «8 'HŒ‹LLLB‹H™\İÜ™HH^XİŒKŒ‹HØ\™\X\˜[˜ÙK^Ù\›ÜˆH[YHÛÜ›™\ˆ˜Y]\È[™HXZ[ˆØ\™Y[™ËƒB‹H™]™\Hœ›ØY\ˆ[YHÛÛÜœË\ÙÜ˜\H[™ÙXİ[Ûˆİ\™˜XÙ\È[›ÙXÙY[ˆH[œX›\ÚYKŒ‹ŒL\İZ[ƒBƒBˆÈÈKŒ‹ŒL0è¸ «8 'HŒ‹LLLB‹H›ÛİÈÛYH\ÜÚ\İ[[YHÛÛÜœË\ÙÜ˜\K›Ü™\œË˜Y]\ËÚYİÜÈ[™›Øİ\Èİ[\ËƒB‹HYÈXZ[ˆÛÛZ[™\ˆY[™È[™™\Ù\™H™XYX›H[XYÙHİ™\›^\ËƒB‹H[˜ÛYHHØÜ™Y[œÚİØ[\H[™Ù]\™\™\]Z\Ú]\È[ˆH™^™[X\ÙHØİ[Y[][Û‹ƒB‹H\ÙHÜX›HX\šÙİÛˆ[™XœÛÛ]HØÜ™Y[œÚİT“È[ˆH‘PQQH›ÜˆPÔËƒBƒBˆÈÈKŒ‹H0è¸ «8 'HŒ‹LLLCB‹H]]ÛX]XØ[H™YÚ\İ\ˆ[™\]HHÚ\™Yİ™[XÙH™\Ûİ\˜ÙH[ˆİÜ˜YÙH[ÙKƒB‹H™]\ÙHX[X[[šY\È[™™[[İ™H\XØ]\È›ÜˆH[YÜ˜][Ûˆ[™Ú[ƒB‹HÙY\PSS™\Ûİ\˜Ù\ÈX[X[[™\ÛÛ]H™YÚ\İ˜][Ûˆ˜Z[\™\Èœ›ÛHÙ[œÛÜˆÙ]\ƒBƒBˆÈÈKŒ‹0è¸ «8 'HŒ‹LLLCB‹H\HMˆY[™ÈX›İ™H[™™[İÈHŞ[›ÜÚ\ËƒB‹H™\\™H™\ÜÚ]ÜHØİ[Y[][Ûˆ[™˜[Y][ÛˆÛÜšÙ›İÜËƒBƒBˆÈÈKŒ‹ÃB‹HY\İÙ\\˜]ÜœÈ[™YÙ\›X[ˆ[™Ü[š\Ú˜[œÛ][ÛœËƒBƒBˆÈÈKŒ‹ƒB‹HÜ[š[™ÈHÙXİ[ÛˆÛÛ\Ù\ÈHİ\ˆÙXİ[ÛœËƒBƒBˆÈÈKŒ‹CB‹H\Ü^HHŞ[›ÜÚ\È™[İÈHš\ÚX›HÜİ\ˆXÜ›ÜÜÈH[ÚYƒBƒBˆÈÈKŒ‹B‹HY[š[X]YÙXİ[ÛœËÜ˜Z]Ø\[ÛœÈ[™˜[˜XÚÈÚ[İY]\ËƒBƒBˆÈÈKŒ‹ŒÃB‹HÙ\\˜]H˜[œÛ][Ûˆ”ÓÓˆÛİ\˜Ù\È[™Z[ØÜš\ƒB
+# Changelog
+
+## 2.2.0 â€” 2026-12-03
+
+- Show a localized estimated playback finish time beside the total runtime, aligned with the remaining-time display.
+- Keep the estimate current locally while playing or paused, without additional Emby requests.
+- Limit title artwork to 30% of the card width.
+
+## 2.1.0 â€” 2026-11-05
+
+- Limit title artwork to one third of the card width.
+- Enable playback controls by default for new cards while preserving existing saved settings.
+- Update user guides for the Home Assistant Marketplace in English and French.
+
+## 2.0.0 â€” 2026-10-23
+
+- Add optional Previous, Stop, Play/Pause and Next controls, automatically linked to the matching native Home Assistant Emby player.
+- Show elapsed and remaining time with locally smoothed progress and no additional Emby polling.
+- Keep the same player layout on mobile and tablet, with progress in the theme accent color.
+- Move the rating to the top right, retain runtime on the left and limit title artwork to half the card width.
+- Compact the visual card editor and place the player option immediately after the entity.
+- Add new mobile and tablet screenshots and player instructions in English and French.
+- Existing card configurations remain compatible; playback controls are disabled by default.
+
+## 1.2.15 â€” 2026-10-21
+
+- Make installation from the default HACS catalog the recommended method.
+- Retain manual installation as an alternative and remove outdated custom-repository and pending-review instructions.
+- Integration and card behavior are unchanged.
+
+## 1.2.14 â€” 2026-10-13
+
+- Check connected idle clients every 5 seconds by default instead of 30.
+- Add live per-client options for idle, playing/paused and absent intervals (5â€“300 seconds).
+- Share session polling for clients with the same server address and API key, using the shortest required interval.
+- Retain metadata/image caching and unchanged-data suppression; limit concurrent metadata requests per server.
+- Translate options into English, French, German and Spanish.
+
+## 1.2.13 â€” 2026-10-09
+
+- Align the English and French guides, including screenshots and configuration examples.
+- Explain that the bundled card is optional and document custom dashboards using each clientâ€™s sensor and image entities.
+- Simplify presentation and compatibility information; add language navigation links.
+- No changes to integration or card behavior.
+
+## 1.2.12 â€” 2026-10-09
+
+- Compact screenshot previews with links to full-size originals in the README.
+- Smaller introductory logo.
+- Card appearance and integration behavior unchanged from v1.2.11.
+
+## 1.2.11 Ã¢â‚¬â€ 2026-10-08
+- Restore the exact v1.2.9 card appearance, except for the theme corner radius and 1 px main card padding.
+- Revert the broader theme colors, typography and section surfaces introduced in the unpublished 1.2.10 test build.
+
+## 1.2.10 Ã¢â‚¬â€ 2026-10-08
+- Follow Home Assistant theme colors, typography, borders, radius, shadows and focus styles.
+- Add 3 px main container padding and preserve readable image overlays.
+- Include the screenshot gallery and setup prerequisites in the next release documentation.
+- Use portable Markdown and absolute screenshot URLs in the README for HACS.
+
+## 1.2.9 Ã¢â‚¬â€ 2026-10-05
+- Automatically register and update the shared Lovelace resource in storage mode.
+- Reuse manual entries and remove duplicates for the integration endpoint.
+- Keep YAML resources manual and isolate registration failures from sensor setup.
+
+## 1.2.8 Ã¢â‚¬â€ 2026-10-05
+- Apply 16 px padding above and below the synopsis.
+- Prepare repository documentation and validation workflows.
+
+## 1.2.7
+- Adjust separators and add German and Spanish translations.
+
+## 1.2.6
+- Opening a section collapses the other sections.
+
+## 1.2.5
+- Display the synopsis below the visible poster across the full width.
+
+## 1.2.4
+- Add animated sections, portrait captions and fallback silhouettes.
+
+## 1.2.3
+- Separate translation JSON sources and build script.

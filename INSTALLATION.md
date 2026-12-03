@@ -1,37 +1,168 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈ[XHY]Y]CBƒB–Ñ[™Û\ÚJ‘PQQK›Y
-H0­ÈÑœ˜[°éØZ\×JS”ÕSUSÓ‹›Y
-CBƒB•[™H[0êYÜ˜][ÛˆÛYH\ÜÚ\İ[İ\ˆ\ÈpêYX\È[ˆÛİ\œÈHXİ\™Hİ\ˆ[ˆÛY[[XKXØÛÛ\YÛ°êYH8 &][™HØ\HHX›X]HH›Ü™˜Xİ[]]™KƒBƒBŠŠ•][\Ù^ˆHØ\H›İ\›šYHİHÜ°êY^ˆ›İ™H›Ü™HX›X]HH›Ü™ŠŠˆÚ\]YHÛY[[XHÛÛ™šYİ\°êH\ÜÜÙHHÛÛˆ›Ü™HØ\]\ˆHpê]YÛ›°êY\È]HÙ\È[]0ê\È[XYÙ\Ë][\ØX›\È[œÈ8 &X]]™\ÈØ\\ÈÛYH\ÜÚ\İ[]°ê\Ù[][ÛœÈ\œÛÛ›˜[\ğêY\ËƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹Øİ\İÛWØÛÛ\Û™[ËÙ[XWÛY]Y]KØœ˜[™ÚXÛÛ‹œ™È[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹Øİ\İÛWØÛÛ\Û™[ËÙ[XWÛY]Y]KØœ˜[™ÚXÛÛ‹œ™Èˆ[H‘[XHY]Y]HˆÚYHŒLØOƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›]œ™È[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›]œ™Èˆ[H‘š[Hİ\ˆX›]H]™XÈY™šXÚH]Ş[›ÜÚ\ÈˆÚYHØOƒBƒB–ĞØ\\™\È8 &pêXÜ˜[—JØØ\\™\ËY0êXÜ˜[ŠH0­ÈÒ[œİ[][Û—JÚ[œİ[][ÛŠH0­ÈĞÛÛ™šYİ\˜][ÛˆHHØ\Hİ™[XÙWJØÛÛ™šYİ\˜][Û‹YK[KXØ\K[İ™[XÙJCBƒBˆÈÈ›Û˜İ[Û›˜[]0ê\ÃBƒB‹Hš[\Ë0ê\\ÛÙ\ÈHğê\šY\È]šY0ê[ÜÈ\œÛÛ›™[\ËÙ[Ûˆ\Èpê]YÛ›°êY\È\ÜÛšX›\È[œÈ[XKƒB‹H°ê\Ù[][ÛˆY\]]™H0èÍY™šXÚH˜Xİ[]]™K\œšpê™K\[ˆ›ÜÜ[Û›™[]ÙÛÈH]™H]™XÈ™\Hİ\ˆH^KƒB‹HÛÛ[X[™\ÈHXİ\™H˜Xİ[]]™\Ë[\È0êXÛİ[0êKÜ™\İ[]›ÙÜ™\ÜÚ[Û‹\ÜÛØÚpê\È]]ÛX]\]Y[Y[]HXİ]\ˆ[XHÛÜœ™\ÜÛ™[[œÈÛYH\ÜÚ\İ[ƒB‹HŞ[›ÜÚ\Ë›İK\°êYH][™›Ü›X][ÛœÈšY0ê[Ë]Y[È]Ûİ\Ë]]™\ËƒB‹H°êX[\Ø]]\ˆ]\Ü]x &pèÚ[œHXİ]\œË]™XÈİÜÈ]Ü˜Z]ÈH™[\XÙ[Y[ƒB‹HÙXİ[ÛœÈ[š[pêY\Èˆİ]œš\ˆ[™HÙXİ[Ûˆ™Y™\›YH\È]]™\ËƒB‹H[™ÛZ\Ëœ˜[°éØZ\Ë[[X[™]\ÜYÛ›ÛÙ[ÛˆH[™İYHHÛYH\ÜÚ\İ[ƒB‹H[XYÙ\ÈÙ\šY\È\ˆÛYH\ÜÚ\İ[ÈHÛ0êHTH[XH™\İHİ\ˆHÙ\™]\‹ƒB‹H\Èpê]YÛ›°êY\È[˜Ú[™ğêY\È™H›İ›Ü]Y[\ÈH™XÛÛœİXİ[ÛˆHHØ\KƒBƒBˆÈÈØ\\™\È8 &pêXÜ˜[ƒBƒBØ\\™\È°êY[\ÈHÛYH\ÜÚ\İ[İ\ˆ[Øš[H]X›]Kˆ\È^[\\È][\Ù[8 &Z[\™˜XÙHœ˜[°éØZ\ÙHÈHØ\H™[™]\ÜÚH[ˆÚ\™ÙH8 &X[™ÛZ\Ë8 &X[[X[™]8 &Y\ÜYÛ›ÛˆÛ\]Y^ˆİ\ˆ[™H[XYÙHİ\ˆ8 &[İ]œš\ˆ[ˆZ[HÜšYÚ[˜[KƒBƒBˆÈÈÈ[Øš[CBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹[[Øš[K\Ş[›ÜÚ\ËšœÈ[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹[[Øš[K\Ş[›ÜÚ\ËšœÈˆ[H”Ş[›ÜÚ\È]Xİ]\ˆˆÚYHŒØOƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹[[Øš[K]XÚšXØ[šœÈ[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹[[Øš[K]XÚšXØ[šœÈˆ[H’[™›Ü›X][ÛœÈXÚš\]Y\È]Xİ]\ˆˆÚYHŒØOƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹[[Øš[KXØ\İšœÈ[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹[[Øš[KXØ\İšœÈˆ[H‘\İšX][Ûˆ]Xİ]\ˆˆÚYHŒØOƒBƒBˆÈÈÈX›]CBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›]]XÚšXØ[œ™È[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›]]XÚšXØ[œ™Èˆ[H’[™›Ü›X][ÛœÈXÚš\]Y\ÈˆÚYHØOƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›]XØ\İœ™È[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›]XØ\İœ™Èˆ[H‘\İšX][ÛˆˆÚYHØOƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›][›Ë\Üİ\‹œ™È[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËÜ^Y\‹]X›][›Ë\Üİ\‹œ™Èˆ[H“Xİ]\ˆØ[œÈY™šXÚHˆÚYHØOƒBƒBˆÈÈÈ0â\\ÛÙ\ÈHğê\šY\ÃBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËİX›]]‹\ÚİËšœÈ[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËİX›]]‹\ÚİËšœÈˆ[H°â\\ÛÙHHğê\šYHˆÚYHØOƒBƒBˆÈÈ[œİ[][ÛƒBƒBˆÈÈÈ[œİ[\ˆ\Z\ÈHX\šÙ]XÙHÛYH\ÜÚ\İ[
-™XÛÛ[X[™0êJCBƒBŒKˆİ]œ™^ˆ
-Š”\˜[pê™\È8¡¤ˆX\šÙ]XÙJŠˆ[œÈÛYH\ÜÚ\İ[]™XÚ\˜Ú^ˆ
-Š‘[XHY]Y]JŠ‹ƒBŒ‹ˆİ]œ™^ˆ8 &Z[0êYÜ˜][Ûˆ]0ê[0êXÚ\™Ù^‹[KƒBŒËˆ™Y0ê[X\œ™^ˆÛYH\ÜÚ\İ[Z\ÈÛÛ™šYİ\™^ˆ›İ™HXİ]\ˆÛÛ[YH[™\]pêHÚKY\ÜÛİ\ËƒBƒBˆÈÈÈ]˜[HÛÛ™šYİ\™\ˆ[ˆXİ]\ƒBƒBŠŠ“HXİ]\ˆ[XHÚX›0êHÚ]0ê™HXİYˆ]ÛÛ›™Xİ0êH]HÙ\™]\ˆ[XHİ\ˆ0ê™H0ê]Xİ0êKŠŠˆİ]œ™^ˆ8 &X\XØ][Ûˆ[XHİ\ˆÙ]\\™Z[ÛÛ›™Xİ^‹]›İ\È]Z\ÜÙ^‹[Hİ]™\H[™[HÛÛ™šYİ\˜][Û‹ˆ[[Y\ˆ[š\]Y[Y[8 &X\\™Z[™HİY™š]\ËˆH0ê]Xİ[Ûˆ][\ÙH\ÈÙ\ÜÚ[ÛœÈXİ]™\ÈHÙ\™]\‹]›ÛˆH\İHHİ\È\È\\™Z[È][\ğê\È]\\˜]˜[ƒBƒB”ÚHHXİ]\ˆ¸ &X\\˜pë\Ë[˜Ù^ˆœšpê™[Y[[™HXİ\™KZ\È™]™[™^ˆ0è8 &pê]\HHÛÛ›™^[Ûˆ]HÙ\™]\ˆ]˜[Y^‹[H0è›İ]™X]Hİ\ˆXİX[\Ù\ˆH\İKˆ°ê\0ê]^ˆÙ]H°ê\\˜][Ûˆİ\ˆÚ\]YHXİ]\ˆİ\0ê[Y[Z\™KƒBƒBˆÈÈÈÛÛ™šYİ\™\ˆHXİ]\ƒBƒBŒKˆİ]œ™^ˆ
-Š”\˜[pê™\È8¡¤ˆ\\™Z[È]Ù\šXÙ\È8¡¤ˆZ›İ]\ˆ[™H[0êYÜ˜][Ûˆ8¡¤ˆ[XHY]Y]JŠ‹ƒBŒ‹ˆ™[œÙZYÛ™^ˆH›İØÛÛK8 &XY™\ÜÙHHÙ\™]\‹HÜ]HÛ0êHTH[XKZ\Èğê[Xİ[Û›™^ˆHÛY[0èİZ]œ™Kˆ0ê[X\œ™^ˆHÛY[ø &Z[¸ &X\\˜pë\È[œÈH\İKƒBŒËˆH™\ÜÛİ\˜ÙHHHØ\H\İ[œ™YÚ\İ°êYH]]ÛX]\]Y[Y[ÜœÜ]YH\È™\ÜÛİ\˜Ù\ÈÛÛğê\°êY\È\ˆ8 &Z[\™˜XÙKˆ™XÚ\™Ù^ˆH˜]šYØ]]\ˆ\°êÈH™Y0ê[X\œ˜YÙKˆİ\ˆ\È™\ÜÛİ\˜Ù\Èğê\°êY\È[ˆPSSZ›İ]^ˆÙ]HT“ÛÛ[YH
-Š›[Ù[H˜]˜TØÜš\
-ŠˆƒBƒB˜^B‹Ø\KÙ[XWÛY]Y]KÙ[XK[Y]Y]KXØ\™šœÏİL‹Œ‹ŒB˜BƒB‘[ˆ[ÙHİØÚØYÙK8 &Z[0êYÜ˜][ÛˆÜ°êYHİHY]0è›İ\ˆØH™\ÜÛİ\˜ÙH]İ\š[YH\ÈİX›ÛœÈÛÜœ™\ÜÛ™[^Xİ[Y[0èÛÛˆY™\ÜÙKˆ\È[°êY\ÈX[Y[\È^\İ[\È0èÙ]HY™\ÜÙHÛÛ°ê]][\ğêY\Ëˆ\È]]™\ÈT“™HÛÛ\È[ÙYšpêY\Ëˆ\È™\ÜÛİ\˜Ù\ÈPSS°êXÙ\ÜÚ][İZ›İ\œÈ[™HZ\ÙH0è›İ\ˆX[Y[K]™XÈHpê›YHT“]\Nˆ[Ù[Xˆİ\š[Y\ˆİH™XÚ\™Ù\ˆ[ˆÛY[[XHÛÛœÙ\™HH™\ÜÛİ\˜ÙH\YğêYHHHØ\KƒBƒBˆÈÈÈ[œİ[][ÛˆX[Y[H
-[\›˜]]™JCBƒBŒKˆ0ê[0êXÚ\™Ù^ˆ8 &X\˜Ú]™H
-Š”Ûİ\˜ÙHÛÙH
-š\
-JŠˆHHÙ\›špê™H™\œÚ[Û—JÎ‹ËÙÚ]X‹˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÜ™[X\Ù\ËÛ]\İ
-H]^˜^Y^‹[KƒBŒ‹ˆÛÜY^ˆHÜÜÚY\ˆİ\İÛWØÛÛ\Û™[ËÙ[XWÛY]Y]XH8 &X\˜Ú]™H[œÈHÜÜÚY\ˆİ\İÛWØÛÛ\Û™[ØHÛYH\ÜÚ\İ[ƒBŒËˆ™Y0ê[X\œ™^ˆÛYH\ÜÚ\İ[Z\ÈİZ]™^ˆHÙXİ[Ûˆ
-ŠÛÛ™šYİ\™\ˆHXİ]\ŠŠˆÚKY\Üİ\ËƒBƒBˆÈÈÛÛ™šYİ\˜][ÛˆHHØ\Hİ™[XÙCBƒBÚÚ\Ú\ÜÙ^ˆHØ\]\ˆHXİ]\ˆ]Xİ]™^ˆİH0ê\ØXİ]™^ˆHXİ]\‹8 &XY™šXÚKHšY0ê[Ë8 &X]Y[Ë\ÈÛİ\Ë]]™\È]H\İšX][Ûˆ\™Xİ[Y[[œÈ8 &pêY]]\ˆš\İY[HØ\HHÛYH\ÜÚ\İ[ƒBƒBH™YHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËØÛÛ™šYİ\˜][Û‹\^Y\‹œ™È[YÈÜ˜ÏHšÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÔY›Ñ[Ø\™ÛËÚKY[XK[Y]Y]KÛXZ[‹ÙØÜËÜØÜ™Y[œÚİËØÛÛ™šYİ\˜][Û‹\^Y\‹œ™Èˆ[H°âY]]\ˆš\İY[ÛYH\ÜÚ\İ[HHØ\H[XHY]Y]HˆÚYHØOƒBƒB•›İ\Èİ]™^ˆ0êYØ[[Y[ÛÛ™šYİ\™\ˆHØ\H[ˆPSSƒBƒB˜X[[B\Nˆİ\İÛN™[XK[Y]Y]KXØ\™B™[]NˆÙ[œÛÜ‹™[XWÛY]Y]WÜÚY[İƒBœÚİ×ÜÜİ\ˆYCBœÚİ×İšY[ÎˆYCBœÚİ×Ø]Y[ÎˆYCBœÚİ×ÜİX]\ÎˆYCBœÚİ×ØØ\İˆYCBœÚİ×Ü^Y\ˆYCB˜BƒB”™[\XÙ^ˆ8 &Y[]0êHH8 &Y^[\H\ˆ›İ™HØ\]\‹ˆÙ\ÈÜ[ÛœÈÛÛ]\ÜÚH\ÜÛšX›\È[œÈ8 &pêY]]\ˆš\İY[ˆ8 &XY™šXÚHÛÛ˜Ù\›™HH°ê\Ù[][ÛˆÜš^›Û[Kˆ\ÈÙXİ[ÛœÈšY\ÈÛÛX\Ü]pêY\Ëˆ\È]™\ËŞ[›ÜÚ\ËÙ[œ™\È]°í\È™\İ[[œÈH[™İYH›İ\›šYH\ˆ[XKƒBƒBˆÈÈÈXİ]\ˆ˜Xİ[]YƒBƒBXİ]™^ˆ
-ŠY™šXÚ\ˆHXİ]\ˆ]H›ÙÜ™\ÜÚ[ÛŠŠˆ[œÈ8 &pêY]]\ˆš\İY[
-Úİ×Ü^Y\ˆYX[ˆPSS
-KˆÙ]HÜ[Ûˆ\İXİ]°êYH\ˆ0êY˜]]İ\ˆ\È›İ]™[\ÈØ\\Ëˆ\ÈØ\\È^\İ[\ÈÛÛœÙ\™[]\ˆ°êYÛYÙHÈÙ[\ÈÜ°êpêY\È]˜[ÙHÚ[™Ù[Y[Ø[œÈÜ[ÛˆÚİ×Ü^Y\˜™\İ[Ø[œÈÛÛ[X[™\ÈHXİ\™KƒBƒB“8 &Z[0êYÜ˜][Ûˆ˜]]™H
-Š‘[XJŠˆÚ]›İ\›š\ˆ[™H[]0êHYYXWÜ^Y\˜ÛÜœ™\ÜÛ™[H[œÈÛYH\ÜÚ\İ[ˆ[XHY]Y]H8 &X\ÜÛØÚYH]]ÛX]\]Y[Y[Ü°è˜ÙH0è8 &ZY[YšX[HÛY[[XKpê›YHÚH8 &Y[]0êHH0ê]0êH™[›Û[pêYKˆ]Xİ[™Hğê[Xİ[Ûˆİ\0ê[Y[Z\™H¸ &Y\İ°êXÙ\ÜØZ\™KˆØ[œÈ[]0êHÛÜœ™\ÜÛ™[KH›ØÈXİ]\ˆ\İX\Ü]pêHÈ\Èpê]YÛ›°êY\È]\È[XYÙ\ÈÛÛ[Y[H›Û˜İ[Û›™\ˆ[™0ê\[™[[Y[ƒBƒB“ÜœÜ]YHH[\ÈHXİ\™H™\İ[\İ\ÜÛšX›KHØ\HY™šXÚH]\ÜÚH8 &Z]\™HHš[ˆ\İ[pêYH0èğí0êHHH\°êYHİ[KƒBƒBˆÈÈÜ°êY\ˆ›İ™H›Ü™HX›X]HH›Ü™BƒB“HØ\H[XHY]Y]H›İ\›šYH\İ˜Xİ[]]™Kˆ8 &Z[0êYÜ˜][ÛˆÜ°êYH\È[]0ê\Èİ\ˆÚ\]YHÛY[[XHÛÛ™šYİ\°êHˆ›İ\Èİ]™^ˆÛ˜ÈÜ°êY\ˆ›İ™H›Ü™H°ê\Ù[][Ûˆ]™XÈ\ÈØ\\ÈÛYH\ÜÚ\İ[™[˜[[ˆÚ\™ÙHÙ\È[]0ê\È]]\œÈ]šX]ËƒBƒB‹H
-ŠØ\]\ˆ›İÈ^Z[™ÈŠŠˆ]™HXİY[]]šX]È[È]YHŞ[›ÜÚ\ËÙ[œ™\Ë[›°êYK\°êYK›İ\Ë0ê]Z[ÈHğê\šYKÜØZ\ÛÛ‹ğê\\ÛÙK[™›Ü›X][ÛœÈšY0ê[ËØ]Y[ËÜÛİ\Ë]]™\Ë°êX[\Ø]]\ˆ]Xİ]\œËƒB‹H
-Š‘[]0ê\È[XYÙ\ÈŠŠˆY™šXÚK\œšpê™K\[‹ÙÛÈH]™KÜ˜Z]H°êX[\Ø]]\ˆ]Ú[œHÜ˜Z]È8 &XXİ]\œËÙ[Ûˆ\È[XYÙ\È\ÜÛšX›\È[œÈ[XKƒBƒB”™]›İ]™^ˆÙ\È[]0ê\È[œÈ
-Š”\˜[pê™\È8¡¤ˆ\\™Z[È]Ù\šXÙ\È8¡¤ˆ[XHY]Y]JŠ‹Z\Èİ]œ™^ˆ8 &X\\™Z[ÛÜœ™\ÜÛ™[]HÛY[ˆÛÛœİ[^ˆ\È]šX]ÈHØ\]\ˆ[œÈ
-Š“İ][ÈH0ê]™[Ü[Y[8¡¤ˆ0â]]ÊŠ‹ˆ\ÈY[YšX[È8 &Y[]0ê\È0ê\[™[H›İ™H[œİ[][Ûˆˆ][\Ù^ˆÙ]^Y™šXÚ0ê\È[œÈ›İ™HÛYH\ÜÚ\İ[ƒBƒB“HØ\]\ˆ^ÜÙH]\ÜÚHÜİ\—Ù[]X˜XÚÙ›ÜÙ[]X]ÙÛ×Ù[]XˆÜœÜ]YH\È\œÛÛ›™\ÈÛÛ\ÜÛšX›\Ë\™XİÜ˜]\È[°êY\ÈHXİÜœØÛÛY[›™[]\œÈ›Û\Ë°í\È]°êY°ê\™[˜Ù\È[XYÙWÙ[]Xˆ\Èpê]YÛ›°êY\È0ê\[™[\È[™›Ü›X][ÛœÈ›İ\›šY\È\ˆ[XHÈ\È[]0ê\È[XYÙ\È]]™[0ê™H[™\ÜÛšX›\ÈÜœÜ]x &X]Xİ[™H[XYÙHÛÜœ™\ÜÛ™[H¸ &Y^\İKƒBƒBˆÈÈ0ê[Z\ÈH°ê\šYšXØ][ÛƒBƒB“İ]œ™^ˆ
-Š”\˜[pê™\È8¡¤ˆ\\™Z[È]Ù\šXÙ\È8¡¤ˆ[XHY]Y]JŠ‹Z\ÈHÛÛ™šYİ\˜][Û‹Û\ÈÜ[ÛœÈHXİ]\ˆÛÛ˜Ù\›°êKˆ\È0ê[Z\ÈÛÛ°êYÛX›\ÈH
-ŠH0èÌÙXÛÛ™\ÊŠ‹[ˆÙXÛÛ™\È[pê™\ÈƒBƒBŸ0â]]HXİ]\ˆ˜[]\ˆ\ˆ0êY˜]]BŸKKHKKHBŸÛÛ›™Xİ0êKØ[œÈXİ\™HHÙXÛÛ™\ÈBŸ[ˆXİ\™HİH[ˆ]\ÙHHÙXÛÛ™\ÈBŸXœÙ[\ÈÙ\ÜÚ[ÛœÈ[XHÌÙXÛÛ™\ÈBƒB“\ÈÚ[™Ù[Y[Èø &X\\]Y[[[pêYX][Y[Ø[œÈ™Y0ê[X\œ™\ˆÛYH\ÜÚ\İ[ˆ\ÈXİ]\œÈ0êZ°èÛÛ™šYİ\°ê\È™péÛÚ]™[]]ÛX]\]Y[Y[Ù\È˜[]\œÈ\ˆ0êY˜]]ˆ\ÈXİ]\œÈ][\Ø[Hpê›YHY™\ÜÙHHÙ\™]\ˆ]Hpê›YHÛ0êHTH\YÙ[[™HÙ][H™\]pêHHÙ\ÜÚ[ÛœË]H0ê[ZHH\ÈÛİ\™\]Z\È\ˆ]\œÈ0ê]]ÈXİY[Ëˆ\ÈY™\ÜÙ\ÈHÙ\™]\ˆİHÛ0ê\ÈTHY™°ê\™[\ÈÛÛ˜Z]0êY\Èğê\\°ê[Y[ˆ\È0ê[Z\È\ÈÛİ\È]YÛY[[\È™\]pê\ÈÈ\ÈØXÚ\È\Èpê]YÛ›°êY\È]\È[XYÙ\È™\İ[XİYœËƒBƒB’[ø &XYÚ]H0ê[Z\ÈH°ê\šYšXØ][Û‹\È8 &][™HØ\˜[YHİ\ˆH[\Èİ[8 &XY™šXÚYÙHˆ[XHÚ]8 &XX›Ü™ÚYÛ˜[\ˆHXİ\™KZ\È\Èpê]YÛ›°êY\È][XYÙ\ÈÚ]™[0ê™HÚ\™ğêY\ËˆÚH›İ\Èİ]œ™^ˆ8 &X\XØ][Ûˆ[XH]0ê[X\œ™^ˆ[ˆš[H[ˆpê›YH[\ËH0ê[ZHHXİ]\ˆXœÙ[]][˜ÛÜ™HY™™Xİ\ˆH0ê]Xİ[Û‹ˆ\ÜØ^Y^ˆHH°êYZ\™H0èLÙXÛÛ™\ÈÚH°êXÙ\ÜØZ\™Kˆ\°êÈ[™H\œ™]\ˆHÛÛ›™^[Ûˆ]HÙ\™]\‹\È°ê\šYšXØ][ÛœÈ\ÈÙ\ÜÚ[ÛœÈ™\™[›™[\°êÈÌÙXÛÛ™\ËƒBƒBˆÈÈ\ÚY]\œÈXİ]\œÈ[XCBƒBZ›İ]^ˆ[™HÛÛ™šYİ\˜][ÛˆH8 &Z[0êYÜ˜][Ûˆİ\ˆÚ\]YHXİ]\ˆ[XHƒBƒBŒKˆİ]œ™^ˆ[XHİ\ˆHXİ]\ˆİ\0ê[Y[Z\™Hİ\ˆ]YHHÙ\™]\ˆH™XÛÛ›˜Z\ÜÙHÛÛ[YHÛY[XİY‹ƒBŒ‹ˆ[œÈ
-Š”\˜[pê™\È8¡¤ˆ\\™Z[È]Ù\šXÙ\È8¡¤ˆZ›İ]\ˆ[™H[0êYÜ˜][ÛŠŠ‹ÚÚ\Ú\ÜÙ^ˆ0è›İ]™X]H
-Š‘[XHY]Y]JŠ‹ƒBŒËˆ™[œÙZYÛ™^ˆ\Èpê›Y\È\˜[pê™\ÈHÙ\™]\ˆ]Hpê›YHÛ0êHTHÚHHXİ]\ˆ][\ÙHHpê›YHÙ\™]\ˆ[XKƒBˆğê[Xİ[Û›™^ˆHXİ]\ˆİ\0ê[Y[Z\™Kˆ[ˆXİ]\ˆ0êZ°èÛÛ™šYİ\°êH™H]]\È0ê™HZ›İ]0êH]^›Ú\ËƒBKˆZ›İ]^ˆ[™H›İ]™[HØ\H]HX›X]HH›Ü™İH\\]Y^ˆ[™HØ\H^\İ[K]ğê[Xİ[Û›™^ˆHØ\]\ˆH›İ]™X]HXİ]\ˆ[œÈ8 &pêY]]\ˆš\İY[ƒBƒBÚ\]YHXİ]\ˆÜÜğêHÛÛˆ›Ü™HØ\]\ˆ]Ù\È[]0ê\È[XYÙ\Ëˆ™]›İ]™^ˆH›ÛˆØ\]\ˆ\›ZH\È[]0ê\È\ÜÛØÚpêY\È0èØHÛÛ™šYİ\˜][ÛˆÈ\ÈY[YšX[È0ê\[™[H›İ™H[œİ[][Û‹ˆÚ\]YHØ\HY™šXÚHHpêYXH[ˆÛİ\œÈHXİ\™Hİ\ˆHXİ]\ˆğê[Xİ[Û›°êHˆ\ÚY]\œÈØ\\È]]™[Û˜È°ê\Ù[\ˆÚ[][[°ê[Y[\ÈpêYX\ÈY™°ê\™[ËƒBƒB•İ\È\ÈXİ]\œÈ\YÙ[[™HÙ][H™\ÜÛİ\˜ÙH˜]˜TØÜš\ˆ¸ &XZ›İ]^ˆ\ÈH™\ÜÛİ\˜ÙHİ\0ê[Y[Z\™HšHH]^pêYHÛÜYH\ÈšXÚY\œÈH8 &Z[0êYÜ˜][Û‹ˆÙ[Hø &X\\]YH]\ÜÚH]^™\ÜÛİ\˜Ù\Èğê\°êY\È[ˆPSSˆ0êXÛ\™^ˆH™\ÜÛİ\˜ÙH[™HÙ][H›Ú\ËƒBƒBˆÈÈ0ê\[›˜YÙCBƒB‹H
-Šİ\İÛH[[Y[Ù\È›İ^\İŠŠˆ°ê\šYšY^ˆ8 &UT“HH™\ÜÛİ\˜ÙK™Y0ê[X\œ™^ˆÛYH\ÜÚ\İ[]XİX[\Ù^ˆHØXÚHH˜]šYØ]]\‹ƒB‹H
-ŠÛY[XœÙ[ŠŠˆ0ê[X\œ™^ˆHÛY[[XH]™XÛÛ[Y[˜Ù^ˆHÛÛ™šYİ\˜][Û‹ƒB‹H
-Š”\œÛÛ›™\ÈİH[XYÙ\ÈX[œ]X[\ÈŠŠˆ°ê\šYšY^ˆ\Èpê]YÛ›°êY\ÈHpêYXH[œÈ[XHÈ\ÈÛÛ][ÛœÈH™[\XÙ[Y[0ê\[™[\ÈÛ›°êY\È\ÜÛšX›\ËƒB‹H
-Š]Xİ[™HXİ\™HY™šXÚ0êYHŠŠˆ°ê\šYšY^ˆ]YHHÛY[ÛÛ™šYİ\°êH]šY[ˆHpêYXKƒBƒBˆÈÈÛÛ\]Xš[]0êCBƒB•\İ0êH]™XÈÛYH\ÜÚ\İ[ÛÜ™H
-ŠŒŒ‹K
-Š‹[\™˜XÙH
-ŠŒŒŒ‹ÊŠ‹ˆ\È™\œÚ[ÛœÈ[0ê\šY]\™\È¸ &[Û\È0ê]0êH°ê\šYšpêY\ËƒBƒBˆÈÈÛÛšXY\ƒBƒBÛÛœİ[^ˆĞÓÓ•’P•US‘Ë›YJÓÓ•’P•US‘Ë›Y
-H]ÕS”ÓUSÓ”Ë›YJS”ÓUSÓ”Ë›Y
-Kˆ\È][\Ø]]\œÈ¸ &[Û\È™\ÛÚ[ˆHğê[°ê\™\ˆH˜]˜TØÜš\›İ\›šKˆH™\œÚ[Ûˆ[™ÛZ\ÙHHÙHİZYH\İ\ÜÛšX›H[œÈÔ‘PQQK›YJ‘PQQK›Y
-KƒBƒBˆÈÈXÙ[˜ÙCBƒB“RU8 %›Ú\ˆÓPÑS”ÑWJPÑS”ÑJKƒB
+# Emby Metadata
+
+[English](README.md) Â· [FranÃ§ais](INSTALLATION.md)
+
+Une intÃ©gration Home Assistant pour les mÃ©dias en cours de lecture sur un client Emby, accompagnÃ©e dâ€™une carte de tableau de bord facultative.
+
+**Utilisez la carte fournie ou crÃ©ez votre propre tableau de bord.** Chaque client Emby configurÃ© dispose de son propre capteur de mÃ©tadonnÃ©es et de ses entitÃ©s images, utilisables dans dâ€™autres cartes Home Assistant et prÃ©sentations personnalisÃ©es.
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/custom_components/emby_metadata/brand/icon.png"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/custom_components/emby_metadata/brand/icon.png" alt="Emby Metadata" width="128"></a>
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet.png"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet.png" alt="Film sur tablette avec affiche et synopsis" width="640"></a>
+
+[Captures dâ€™Ã©cran](#captures-dÃ©cran) Â· [Installation](#installation) Â· [Configuration de la carte Lovelace](#configuration-de-la-carte-lovelace)
+
+## FonctionnalitÃ©s
+
+- Films, Ã©pisodes de sÃ©ries et vidÃ©os personnelles, selon les mÃ©tadonnÃ©es disponibles dans Emby.
+- PrÃ©sentation adaptative Ã  768 px, affiche facultative, arriÃ¨re-plan proportionnel et logo du titre avec repli sur le texte.
+- Commandes de lecture facultatives, temps Ã©coulÃ©/restant et progression, associÃ©s automatiquement au lecteur Emby correspondant dans Home Assistant.
+- Synopsis, note, durÃ©e et informations vidÃ©o, audio et sous-titres.
+- RÃ©alisateur et jusquâ€™Ã  cinq acteurs, avec photos et portraits de remplacement.
+- Sections animÃ©es : ouvrir une section referme les autres.
+- Anglais, franÃ§ais, allemand et espagnol, selon la langue de Home Assistant.
+- Images servies par Home Assistant ; la clÃ© API Emby reste sur le serveur.
+- Les mÃ©tadonnÃ©es inchangÃ©es ne provoquent pas de reconstruction de la carte.
+
+## Captures dâ€™Ã©cran
+
+Captures rÃ©elles de Home Assistant sur mobile et tablette. Les exemples utilisent lâ€™interface franÃ§aise ; la carte prend aussi en charge lâ€™anglais, lâ€™allemand et lâ€™espagnol. Cliquez sur une image pour lâ€™ouvrir en taille originale.
+
+### Mobile
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-mobile-synopsis.jpg"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-mobile-synopsis.jpg" alt="Synopsis et lecteur" width="280"></a>
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-mobile-technical.jpg"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-mobile-technical.jpg" alt="Informations techniques et lecteur" width="280"></a>
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-mobile-cast.jpg"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-mobile-cast.jpg" alt="Distribution et lecteur" width="280"></a>
+
+### Tablette
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet-technical.png"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet-technical.png" alt="Informations techniques" width="640"></a>
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet-cast.png"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet-cast.png" alt="Distribution" width="640"></a>
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet-no-poster.png"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/player-tablet-no-poster.png" alt="Lecteur sans affiche" width="640"></a>
+
+### Ã‰pisodes de sÃ©ries
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/tablet-tv-show.jpg"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/tablet-tv-show.jpg" alt="Ã‰pisode de sÃ©rie" width="640"></a>
+
+## Installation
+
+### Installer depuis le Marketplace Home Assistant (recommandÃ©)
+
+1. Ouvrez **ParamÃ¨tres â†’ Marketplace** dans Home Assistant et recherchez **Emby Metadata**.
+2. Ouvrez lâ€™intÃ©gration et tÃ©lÃ©chargez-la.
+3. RedÃ©marrez Home Assistant, puis configurez votre lecteur comme indiquÃ© ci-dessous.
+
+### Avant de configurer un lecteur
+
+**Le lecteur Emby ciblÃ© doit Ãªtre actif et connectÃ© au serveur Emby pour Ãªtre dÃ©tectÃ©.** Ouvrez lâ€™application Emby sur cet appareil, connectez-vous et laissez-la ouverte pendant la configuration. Allumer uniquement lâ€™appareil ne suffit pas. La dÃ©tection utilise les sessions actives du serveur, et non la liste de tous les appareils utilisÃ©s auparavant.
+
+Si le lecteur nâ€™apparaÃ®t pas, lancez briÃ¨vement une lecture, puis revenez Ã  lâ€™Ã©tape de connexion au serveur et validez-la Ã  nouveau pour actualiser la liste. RÃ©pÃ©tez cette prÃ©paration pour chaque lecteur supplÃ©mentaire.
+
+### Configurer le lecteur
+
+1. Ouvrez **ParamÃ¨tres â†’ Appareils et services â†’ Ajouter une intÃ©gration â†’ Emby Metadata**.
+2. Renseignez le protocole, lâ€™adresse du serveur, le port et la clÃ© API Emby, puis sÃ©lectionnez le client Ã  suivre. DÃ©marrez le client sâ€™il nâ€™apparaÃ®t pas dans la liste.
+3. La ressource de la carte est enregistrÃ©e automatiquement lorsque les ressources sont gÃ©rÃ©es par lâ€™interface. Rechargez le navigateur aprÃ¨s le redÃ©marrage. Pour les ressources gÃ©rÃ©es en YAML, ajoutez cette URL comme **module JavaScript** :
+
+```text
+/api/emby_metadata/emby-metadata-card.js?v=2.2.0
+```
+
+En mode stockage, lâ€™intÃ©gration crÃ©e ou met Ã  jour sa ressource et supprime les doublons correspondant exactement Ã  son adresse. Les entrÃ©es manuelles existantes Ã  cette adresse sont rÃ©utilisÃ©es. Les autres URL ne sont pas modifiÃ©es. Les ressources YAML nÃ©cessitent toujours une mise Ã  jour manuelle, avec la mÃªme URL et `type: module`. Supprimer ou recharger un client Emby conserve la ressource partagÃ©e de la carte.
+
+### Installation manuelle (alternative)
+
+1. TÃ©lÃ©chargez lâ€™archive **Source code (zip)** de la [derniÃ¨re version](https://github.com/PedroDelCargo/ha-emby-metadata/releases/latest) et extrayez-la.
+2. Copiez le dossier `custom_components/emby_metadata` de lâ€™archive dans le dossier `custom_components` de Home Assistant.
+3. RedÃ©marrez Home Assistant, puis suivez la section **Configurer le lecteur** ci-dessus.
+
+## Configuration de la carte Lovelace
+
+Choisissez le capteur du lecteur et activez ou dÃ©sactivez le lecteur, lâ€™affiche, la vidÃ©o, lâ€™audio, les sous-titres et la distribution directement dans lâ€™Ã©diteur visuel de carte de Home Assistant.
+
+<a href="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/configuration-player.png"><img src="https://raw.githubusercontent.com/PedroDelCargo/ha-emby-metadata/main/docs/screenshots/configuration-player.png" alt="Ã‰diteur visuel Home Assistant de la carte Emby Metadata" width="640"></a>
+
+Vous pouvez Ã©galement configurer la carte en YAML :
+
+```yaml
+type: custom:emby-metadata-card
+entity: sensor.emby_metadata_shield_tv
+show_poster: true
+show_video: true
+show_audio: true
+show_subtitles: true
+show_cast: true
+show_player: true
+```
+
+Remplacez lâ€™entitÃ© de lâ€™exemple par votre capteur. Ces options sont aussi disponibles dans lâ€™Ã©diteur visuel. Lâ€™affiche concerne la prÃ©sentation horizontale. Les sections vides sont masquÃ©es. Les titres, synopsis, genres et rÃ´les restent dans la langue fournie par Emby.
+
+### Lecteur facultatif
+
+Activez **Afficher le lecteur et la progression** dans lâ€™Ã©diteur visuel (`show_player: true` en YAML). Cette option est activÃ©e par dÃ©faut pour les nouvelles cartes. Les cartes existantes conservent leur rÃ©glage ; celles crÃ©Ã©es avant ce changement sans option `show_player` restent sans commandes de lecture.
+
+Lâ€™intÃ©gration native **Emby** doit fournir une entitÃ© `media_player` correspondante dans Home Assistant. Emby Metadata lâ€™associe automatiquement grÃ¢ce Ã  lâ€™identifiant du client Emby, mÃªme si lâ€™entitÃ© a Ã©tÃ© renommÃ©e. Aucune sÃ©lection supplÃ©mentaire nâ€™est nÃ©cessaire. Sans entitÃ© correspondante, le bloc lecteur est masquÃ© ; les mÃ©tadonnÃ©es et les images continuent de fonctionner indÃ©pendamment.
+
+Lorsque le temps de lecture restant est disponible, la carte affiche aussi lâ€™heure de fin estimÃ©e Ã  cÃ´tÃ© de la durÃ©e totale.
+
+## CrÃ©er votre propre tableau de bord
+
+La carte Emby Metadata fournie est facultative. Lâ€™intÃ©gration crÃ©e des entitÃ©s pour chaque client Emby configurÃ© : vous pouvez donc crÃ©er votre propre prÃ©sentation avec des cartes Home Assistant prenant en charge ces entitÃ©s et leurs attributs.
+
+- **Capteur Now Playing :** titre actuel et attributs tels que synopsis, genres, annÃ©e, durÃ©e, notes, dÃ©tails de sÃ©rie/saison/Ã©pisode, informations vidÃ©o/audio/sous-titres, rÃ©alisateur et acteurs.
+- **EntitÃ©s images :** affiche, arriÃ¨re-plan, logo du titre, portrait du rÃ©alisateur et cinq portraits dâ€™acteurs, selon les images disponibles dans Emby.
+
+Retrouvez ces entitÃ©s dans **ParamÃ¨tres â†’ Appareils et services â†’ Emby Metadata**, puis ouvrez lâ€™appareil correspondant au client. Consultez les attributs du capteur dans **Outils de dÃ©veloppement â†’ Ã‰tats**. Les identifiants dâ€™entitÃ©s dÃ©pendent de votre installation : utilisez ceux affichÃ©s dans votre Home Assistant.
+
+Le capteur expose aussi `poster_entity`, `backdrop_entity` et `logo_entity`. Lorsque des personnes sont disponibles, `director` et les entrÃ©es de `actors` contiennent leurs noms, rÃ´les et rÃ©fÃ©rences `image_entity`. Les mÃ©tadonnÃ©es dÃ©pendent des informations fournies par Emby ; les entitÃ©s images peuvent Ãªtre indisponibles lorsquâ€™aucune image correspondante nâ€™existe.
+
+## DÃ©lais de vÃ©rification
+
+Ouvrez **ParamÃ¨tres â†’ Appareils et services â†’ Emby Metadata**, puis la configuration/les options du lecteur concernÃ©. Les dÃ©lais sont rÃ©glables de **5 Ã  300 secondes**, en secondes entiÃ¨res :
+
+| Ã‰tat du lecteur | Valeur par dÃ©faut |
+| --- | --- |
+| ConnectÃ©, sans lecture | 5 secondes |
+| En lecture ou en pause | 5 secondes |
+| Absent des sessions Emby | 30 secondes |
+
+Les changements sâ€™appliquent immÃ©diatement, sans redÃ©marrer Home Assistant. Les lecteurs dÃ©jÃ  configurÃ©s reÃ§oivent automatiquement ces valeurs par dÃ©faut. Les lecteurs utilisant la mÃªme adresse de serveur et la mÃªme clÃ© API partagent une seule requÃªte de sessions, au dÃ©lai le plus court requis par leurs Ã©tats actuels. Les adresses de serveur ou clÃ©s API diffÃ©rentes sont traitÃ©es sÃ©parÃ©ment. Des dÃ©lais plus courts augmentent les requÃªtes ; les caches des mÃ©tadonnÃ©es et des images restent actifs.
+
+Il sâ€™agit de dÃ©lais de vÃ©rification, pas dâ€™une garantie sur le temps total dâ€™affichage : Emby doit dâ€™abord signaler la lecture, puis les mÃ©tadonnÃ©es et images doivent Ãªtre chargÃ©es. Si vous ouvrez lâ€™application Emby et dÃ©marrez un film en mÃªme temps, le dÃ©lai du lecteur absent peut encore affecter la dÃ©tection. Essayez de le rÃ©duire Ã  10 secondes si nÃ©cessaire. AprÃ¨s une erreur de connexion au serveur, les vÃ©rifications des sessions reprennent aprÃ¨s 30 secondes.
+
+## Plusieurs lecteurs Emby
+
+Ajoutez une configuration de lâ€™intÃ©gration pour chaque lecteur Emby :
+
+1. Ouvrez Emby sur le lecteur supplÃ©mentaire pour que le serveur le reconnaisse comme client actif.
+2. Dans **ParamÃ¨tres â†’ Appareils et services â†’ Ajouter une intÃ©gration**, choisissez Ã  nouveau **Emby Metadata**.
+3. Renseignez les mÃªmes paramÃ¨tres de serveur et la mÃªme clÃ© API si le lecteur utilise le mÃªme serveur Emby.
+4. SÃ©lectionnez le lecteur supplÃ©mentaire. Un lecteur dÃ©jÃ  configurÃ© ne peut pas Ãªtre ajoutÃ© deux fois.
+5. Ajoutez une nouvelle carte au tableau de bord, ou dupliquez une carte existante, et sÃ©lectionnez le capteur du nouveau lecteur dans lâ€™Ã©diteur visuel.
+
+Chaque lecteur possÃ¨de son propre capteur et ses entitÃ©s images. Retrouvez le bon capteur parmi les entitÃ©s associÃ©es Ã  sa configuration ; les identifiants dÃ©pendent de votre installation. Chaque carte affiche le mÃ©dia en cours de lecture sur le lecteur sÃ©lectionnÃ© : plusieurs cartes peuvent donc prÃ©senter simultanÃ©ment des mÃ©dias diffÃ©rents.
+
+Tous les lecteurs partagent une seule ressource JavaScript. Nâ€™ajoutez pas de ressource supplÃ©mentaire ni de deuxiÃ¨me copie des fichiers de lâ€™intÃ©gration. Cela sâ€™applique aussi aux ressources gÃ©rÃ©es en YAML : dÃ©clarez la ressource une seule fois.
+
+## DÃ©pannage
+
+- **Custom element does not exist :** vÃ©rifiez lâ€™URL de la ressource, redÃ©marrez Home Assistant et actualisez le cache du navigateur.
+- **Client absent :** dÃ©marrez le client Emby et recommencez la configuration.
+- **Personnes ou images manquantes :** vÃ©rifiez les mÃ©tadonnÃ©es du mÃ©dia dans Emby ; les solutions de remplacement dÃ©pendent des donnÃ©es disponibles.
+- **Aucune lecture affichÃ©e :** vÃ©rifiez que le client configurÃ© lit bien le mÃ©dia.
+
+## CompatibilitÃ©
+
+TestÃ© avec Home Assistant Core **2026.9.4**, interface **20260826.7**. Les versions antÃ©rieures nâ€™ont pas Ã©tÃ© vÃ©rifiÃ©es.
+
+## Contribuer
+
+Consultez [CONTRIBUTING.md](CONTRIBUTING.md) et [TRANSLATIONS.md](TRANSLATIONS.md). Les utilisateurs nâ€™ont pas besoin de gÃ©nÃ©rer le JavaScript fourni. La version anglaise de ce guide est disponible dans [README.md](README.md).
+
+## Licence
+
+MIT â€” voir [LICENSE](LICENSE).

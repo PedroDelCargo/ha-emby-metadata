@@ -1,2 +1,11 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈÈ^X˜XÚÈ\İ[X]H[™]H\ÛÜšÃBƒB•HØ\™\Ü^\ÈHØØ[^™Y\İ[X]Yš[š\Ú[YH™\ÚYHHİ[[[YHÚ[ˆHX]Ú[™È^Y\ˆ›İšY\ÈH™[XZ[š[™È\˜][Û‹ˆH\İ[X]H\]\ÈØØ[H[™YÈ›È[XH™\]Y\İËƒBƒB•]H\ÛÜšÈ\È[Z]YÈÌ	HÙˆHØ\™ÚYƒBƒB“™]ÈØ\™È[˜X›H
-Š”ÚİÈ^Y\ˆÛÛ›ÛÈ[™›ÙÜ™\ÜÊŠˆHY˜][Ú[ˆHX]Ú[™È[XHYYXWÜ^Y\˜\È]˜Z[X›Kˆ^\İ[™È\Ú›Ø\™ÈÙY\Z\ˆØ]™YÙ][™ÜÎÈÛ\ˆØ\™ÈÚ]İ]Úİ×Ü^Y\˜™[XZ[ˆ[˜Ú[™ÙYƒBƒB•]H\ÛÜšÈ\È›İÈ[Z]YÈÛ™H\™ÙˆHØ\™ÚYƒBƒBŠŠ•\Ü˜YNŠŠˆ\]Hœ›ÛHHÛYH\ÜÚ\İ[X\šÙ]XÙK™\İ\ÛYH\ÜÚ\İ[[™™[ØY[İ\ˆ\Ú›Ø\™ƒB
+## Playback estimate and title artwork
+
+The card displays a localized estimated finish time beside the total runtime when a matching player provides a remaining duration. The estimate updates locally and adds no Emby requests.
+
+Title artwork is limited to 30% of the card width.
+
+New cards enable **Show player controls and progress** by default when a matching Emby `media_player` is available. Existing dashboards keep their saved settings; older cards without `show_player` remain unchanged.
+
+Title artwork is now limited to one third of the card width.
+
+**Upgrade:** update from the Home Assistant Marketplace, restart Home Assistant and reload your dashboard.
