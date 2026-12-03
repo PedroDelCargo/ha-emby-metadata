@@ -3,7 +3,7 @@
 ## 2.2.0 — 2026-12-03
 
 - Show a localized estimated playback finish time beside the total runtime, aligned with the remaining-time display.
-- Keep the estimate current locally while playing or paused, without additional Emby requests.
+- Keep the estimate current locally during playback, without additional Emby requests.
 - Limit title artwork to 30% of the card width.
 
 ## 2.1.0 — 2026-11-05

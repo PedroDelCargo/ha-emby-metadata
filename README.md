@@ -107,7 +107,7 @@ Enable **Show player controls and progress** in the visual card editor (`show_pl
 
 The built-in **Emby** integration must provide a matching `media_player` entity in Home Assistant. Emby Metadata links it automatically using the Emby client identifier, including when the entity has been renamed. No extra player selection is needed. If no matching entity exists, the player block is hidden; metadata and images still work independently.
 
-When playback has a known remaining duration, the card also shows the estimated finish time beside the total runtime.
+During active playback, when a remaining duration is available, the card also shows the estimated finish time beside the total runtime.
 
 ## Build your own dashboard
 

@@ -107,7 +107,7 @@ Activez **Afficher le lecteur et la progression** dans l’éditeur visuel (`sho
 
 L’intégration native **Emby** doit fournir une entité `media_player` correspondante dans Home Assistant. Emby Metadata l’associe automatiquement grâce à l’identifiant du client Emby, même si l’entité a été renommée. Aucune sélection supplémentaire n’est nécessaire. Sans entité correspondante, le bloc lecteur est masqué ; les métadonnées et les images continuent de fonctionner indépendamment.
 
-Lorsque le temps de lecture restant est disponible, la carte affiche aussi l’heure de fin estimée à côté de la durée totale.
+Pendant la lecture, lorsque le temps restant est disponible, la carte affiche aussi l’heure de fin estimée à côté de la durée totale.
 
 ## Créer votre propre tableau de bord
 

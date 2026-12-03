@@ -922,6 +922,7 @@ class EmbyMetadataCard extends HTMLElement {
     const sameItem = itemId == null || a.media_content_id == null || String(itemId) === String(a.media_content_id);
     const active = sameItem && ["playing", "paused"].includes(player.state);
     const duration = Number.isFinite(a.media_duration) && a.media_duration > 0 ? a.media_duration : NaN;
+    const playing = player.state === "playing";
     let position = active && Number.isFinite(a.media_position) && a.media_position >= 0 ? a.media_position : NaN;
     const updated = Date.parse(a.media_position_updated_at);
     if (player.state === "playing" && Number.isFinite(updated)) position += Math.max(0, (Date.now() - updated) / 1000);
@@ -929,7 +930,7 @@ class EmbyMetadataCard extends HTMLElement {
     if (Number.isFinite(duration)) position = Math.min(duration, position);
     const remaining = duration - position;
     if (estimatedEnd) {
-      estimatedEnd.hidden = !active || !Number.isFinite(remaining) || remaining < 0;
+      estimatedEnd.hidden = !playing || !Number.isFinite(remaining) || remaining < 0;
       if (!estimatedEnd.hidden) {
         estimatedEnd.textContent = this._estimatedEndTime(remaining);
         estimatedEnd.title = estimatedEnd.textContent;
@@ -943,7 +944,6 @@ class EmbyMetadataCard extends HTMLElement {
     slot.querySelector(".player-elapsed").title = this._t("elapsed_time");
     slot.querySelector(".player-remaining").title = this._t("remaining_time");
     const features = Number(a.supported_features) || 0;
-    const playing = player.state === "playing";
     const controls = {
       previous: [16, "previous_track", "skip-previous"], stop: [4096, "stop", "stop"],
       toggle: [playing ? 1 : 16384, playing ? "pause" : "play", playing ? "pause" : "play"],
@@ -959,10 +959,10 @@ class EmbyMetadataCard extends HTMLElement {
     const error = slot.querySelector(".player-error");
     error.hidden = !this._playerError;
     error.textContent = this._playerError ? this._t("player_command_failed") : "";
-    if (this.isConnected && !document.hidden && this._playerVisible && active && Number.isFinite(remaining)) {
+    if (this.isConnected && !document.hidden && this._playerVisible && playing && Number.isFinite(position)) {
       // HA updates must not postpone an already scheduled clock tick.
       if (this._playerTimer == null) {
-        const delay = playing ? Math.max(50, 1000 - (position * 1000 % 1000) + 15) : 60_000;
+        const delay = Math.max(50, 1000 - (position * 1000 % 1000) + 15);
         this._playerTimer = setTimeout(() => {
           this._playerTimer = null;
           this._updatePlayer();
