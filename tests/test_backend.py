@@ -137,11 +137,15 @@ class Tests(unittest.IsolatedAsyncioTestCase):
         self.assertNotIn('CommunityRating',item)
 
     def test_people_slots_skip_nameless_deduplicate_and_guest(self):
-        item=metadata.normalize_item({'People':[{'Id':'bad','Type':'Actor'},ACTOR,ACTOR,{'Name':'Guest','Id':'g','Type':'GuestStar'}]})
-        self.assertEqual(len(item['People']),2)
+        extra=[{'Name':f'Actor {i}','Id':f'a{i}','Type':'Actor','PrimaryImageTag':f't{i}'} for i in range(2,8)]
+        producer={'Name':'Producer','Id':'p','Type':'Producer'}
+        item=metadata.normalize_item({'People':[{'Id':'bad','Type':'Actor'},ACTOR,ACTOR,{'Name':'Guest','Id':'g','Type':'GuestStar'},producer,*extra]})
+        self.assertEqual(len(item['People']),9)
         self.assertEqual(metadata.image_source(item,'actor_1')[0],'a')
         self.assertEqual(metadata.image_source(item,'actor_2')[0],'g')
-        self.assertEqual([p['name'] for p in sensor.people_metadata(item)[1]],['Actor','Guest'])
+        self.assertEqual(metadata.image_source(item,'actor_3')[0],'p')
+        self.assertEqual(len(sensor.people_metadata(item)[1]),8)
+        self.assertEqual(sensor.people_metadata(item)[1][2]['role'],'Producer')
 
     def test_selected_streams_disabled_and_defaults(self):
         item={'MediaStreams':[{'Type':'Subtitle','Index':1},{'Type':'Subtitle','Index':3,'IsDefault':True}]}
