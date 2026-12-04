@@ -13,7 +13,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import DOMAIN
 from .coordinator import EmbyCoordinator
-from .metadata import image_source
+from .metadata import displayed_people, image_source
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -97,9 +97,25 @@ async def async_setup_entry(
         EmbyImageEntity(hass, coordinator, entry, "logo", "Title Logo"),
         EmbyImageEntity(hass, coordinator, entry, "director", "Director"),
     ]
-    for index in range(1, 6):
+    cast_count = len(displayed_people(coordinator.data.get("NowPlayingItem"))[1])
+    for index in range(1, cast_count + 1):
         entities.append(
             EmbyImageEntity(hass, coordinator, entry, f"actor_{index}", f"Actor {index}")
         )
 
     async_add_entities(entities)
+
+    added_cast_count = cast_count
+
+    def add_new_cast_images():
+        nonlocal added_cast_count
+        current_count = len(displayed_people(coordinator.data.get("NowPlayingItem"))[1])
+        if current_count <= added_cast_count:
+            return
+        async_add_entities([
+            EmbyImageEntity(hass, coordinator, entry, f"actor_{index}", f"Actor {index}")
+            for index in range(added_cast_count + 1, current_count + 1)
+        ])
+        added_cast_count = current_count
+
+    entry.async_on_unload(coordinator.async_add_listener(add_new_cast_images))
