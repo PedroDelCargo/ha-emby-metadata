@@ -1,11 +1,9 @@
-## Playback estimate and title artwork
+## Card typography, title artwork and cast
 
-The card displays a localized estimated finish time beside the total runtime when a matching player provides a remaining duration. The estimate updates locally and adds no Emby requests.
+The tagline is slightly larger. The year, total runtime, estimated finish time, elapsed playback time and remaining playback time use the same font size. The rating is unchanged.
 
-Title artwork is limited to 30% of the card width.
+Title artwork is limited to 33.3% of the card width.
 
-New cards enable **Show player controls and progress** by default when a matching Emby `media_player` is available. Existing dashboards keep their saved settings; older cards without `show_player` remain unchanged.
-
-Title artwork is now limited to one third of the card width.
+The cast now includes all people supplied by Emby in one horizontally scrollable row. Six thumbnails fit on wide cards and three on small cards. Home Assistant creates image entities for additional cast members as needed.
 
 **Upgrade:** update from the Home Assistant Marketplace, restart Home Assistant and reload your dashboard.
