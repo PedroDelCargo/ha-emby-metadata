@@ -33,7 +33,7 @@ const cardPath = path.resolve('custom_components/emby_metadata/static/emby-metad
   let result=await layout();
   assert(result.backdrop.height>500,'horizontal backdrop has height');
   assert(Math.abs(result.backdrop.width/result.backdrop.height-16/9)<.01,'proportional backdrop');
-  assert.equal(result.poster,'flex'); assert.equal(result.visiblePeople,6); assert.equal(result.totalPeople,8); assert(!result.overflow);
+  assert.equal(result.poster,'flex'); assert.equal(result.visiblePeople,6); assert.equal(result.totalPeople,9); assert(!result.overflow);
   assert(result.text.includes('S00E02 · Le départ')); assert(result.text.includes('★ 6,4')); assert(!result.text.includes('>None<'));
   await page.screenshot({path:'test-results/horizontal.png',fullPage:true});
   await page.evaluate(()=>card.setConfig({entity:'sensor.emby',show_poster:false}));
@@ -56,7 +56,7 @@ const cardPath = path.resolve('custom_components/emby_metadata/static/emby-metad
   for(const [width,visible,poster] of [[390,3,'none'],[600,3,'none'],[767,3,'none'],[768,6,'flex'],[1100,6,'flex']]){
     await page.evaluate(w=>{document.querySelector('#host').style.width=`${w}px`;card.setConfig({entity:'sensor.emby'});},width);
     await page.waitForTimeout(70);result=await layout();
-    assert.equal(result.visiblePeople,visible);assert.equal(result.totalPeople,8);assert.equal(result.poster,poster);assert(!result.overflow,`overflow at ${width}`);
+    assert.equal(result.visiblePeople,visible);assert.equal(result.totalPeople,9);assert.equal(result.poster,poster);assert(!result.overflow,`overflow at ${width}`);
     if(width===390)await page.screenshot({path:'test-results/vertical.png',fullPage:true});
   }
   const pure=await page.evaluate(()=>{
