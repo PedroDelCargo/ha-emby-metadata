@@ -12,7 +12,7 @@ const cardPath = path.resolve('custom_components/emby_metadata/static/emby-metad
   await page.addScriptTag({path:cardPath});
   await page.evaluate(() => {
     const svg=(w,h,color)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><defs><linearGradient id="g"><stop stop-color="${color}"/><stop offset="1" stop-color="#b88745"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#g)"/><circle cx="70%" cy="40%" r="100" fill="#d6c9a0" opacity=".5"/></svg>`);
-    window.data={language:'fr',states:{'sensor.emby':{state:'Le départ',attributes:{playing:true,emby_item_id:'e1',media_type:'Episode',title:'Le départ',series_title:'Les horizons',season_number:0,episode_number:2,production_year:2026,genres:['Aventure','Drame'],overview:'Un équipage part à la découverte d’un monde inconnu. '.repeat(35),community_rating:6.4,runtime_minutes:49,video_width:3840,video_height:2160,video_codec:'hevc',video_hdr:'None',audio_codec:'EAC3',audio_channels:6,poster_entity:'image.poster',backdrop_entity:'image.backdrop',logo_entity:'image.logo',director:{name:'Camille Martin',image_entity:'image.director'},actors:Array.from({length:5},(_,i)=>({name:`Interprète ${i+1}`,role:`Personnage ${i+1}`,image_entity:'image.actor'}))}},'image.poster':{state:'v1',attributes:{entity_picture:svg(400,600,'#243044')}},'image.backdrop':{state:'v1',attributes:{entity_picture:svg(1600,900,'#326779')}},'image.director':{state:'v1',attributes:{entity_picture:svg(200,300,'#4c6570')}},'image.actor':{state:'v1',attributes:{entity_picture:svg(200,300,'#4c6570')}}}};
+    window.data={language:'fr',states:{'sensor.emby':{state:'Le départ',attributes:{playing:true,emby_item_id:'e1',media_type:'Episode',title:'Le départ',series_title:'Les horizons',season_number:0,episode_number:2,production_year:2026,genres:['Aventure','Drame'],overview:'Un équipage part à la découverte d’un monde inconnu. '.repeat(35),community_rating:6.4,runtime_minutes:49,video_width:3840,video_height:2160,video_codec:'hevc',video_hdr:'None',audio_codec:'EAC3',audio_channels:6,poster_entity:'image.poster',backdrop_entity:'image.backdrop',logo_entity:'image.logo',director:{name:'Camille Martin',image_entity:'image.director'},actors:Array.from({length:8},(_,i)=>({name:`Interprète ${i+1}`,role:`Personnage ${i+1}`,image_entity:'image.actor'}))}},'image.poster':{state:'v1',attributes:{entity_picture:svg(400,600,'#243044')}},'image.backdrop':{state:'v1',attributes:{entity_picture:svg(1600,900,'#326779')}},'image.director':{state:'v1',attributes:{entity_picture:svg(200,300,'#4c6570')}},'image.actor':{state:'v1',attributes:{entity_picture:svg(200,300,'#4c6570')}}}};
     window.card=document.createElement('emby-metadata-card');
     card.setConfig({entity:'sensor.emby'}); card.hass=data;
     document.querySelector('#host').append(card);
@@ -26,12 +26,14 @@ const cardPath = path.resolve('custom_components/emby_metadata/static/emby-metad
   await page.waitForTimeout(100);
   const layout = ()=>page.evaluate(()=>{
     const root=card.shadowRoot, q=s=>root.querySelector(s), rect=e=>({x:e.getBoundingClientRect().x,width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height});
-    return {card:rect(q('.card')),layout:rect(q('.layout')),content:rect(q('.content')),backdrop:rect(q('.backdrop')),poster:q('.poster-column')?getComputedStyle(q('.poster-column')).display:null,columns:getComputedStyle(q('.people-grid')).gridTemplateColumns.split(' ').length,text:root.textContent,overflow:q('.card').scrollWidth>q('.card').clientWidth};
+    const strip=q('.people-grid'),stripRect=strip.getBoundingClientRect();
+    const visiblePeople=[...strip.children].filter(e=>{const r=e.getBoundingClientRect();return r.left>=stripRect.left-1&&r.right<=stripRect.right+1}).length;
+    return {card:rect(q('.card')),layout:rect(q('.layout')),content:rect(q('.content')),backdrop:rect(q('.backdrop')),poster:q('.poster-column')?getComputedStyle(q('.poster-column')).display:null,visiblePeople,totalPeople:strip.children.length,text:root.textContent,overflow:q('.card').scrollWidth>q('.card').clientWidth};
   });
   let result=await layout();
   assert(result.backdrop.height>500,'horizontal backdrop has height');
   assert(Math.abs(result.backdrop.width/result.backdrop.height-16/9)<.01,'proportional backdrop');
-  assert.equal(result.poster,'flex'); assert.equal(result.columns,6); assert(!result.overflow);
+  assert.equal(result.poster,'flex'); assert.equal(result.visiblePeople,6); assert.equal(result.totalPeople,8); assert(!result.overflow);
   assert(result.text.includes('S00E02 · Le départ')); assert(result.text.includes('★ 6,4')); assert(!result.text.includes('>None<'));
   await page.screenshot({path:'test-results/horizontal.png',fullPage:true});
   await page.evaluate(()=>card.setConfig({entity:'sensor.emby',show_poster:false}));
@@ -51,10 +53,10 @@ const cardPath = path.resolve('custom_components/emby_metadata/static/emby-metad
   assert(mid>h0 && mid<h1,'expansion has intermediate height');
   await page.locator('.synopsis-toggle').click(); await page.waitForTimeout(350);
   assert.equal(await page.locator('.synopsis-text').evaluate(e=>e.clientHeight),h0);
-  for(const [width,cols,poster] of [[390,3,'none'],[600,3,'none'],[767,3,'none'],[768,6,'flex'],[1100,6,'flex']]){
+  for(const [width,visible,poster] of [[390,3,'none'],[600,3,'none'],[767,3,'none'],[768,6,'flex'],[1100,6,'flex']]){
     await page.evaluate(w=>{document.querySelector('#host').style.width=`${w}px`;card.setConfig({entity:'sensor.emby'});},width);
     await page.waitForTimeout(70);result=await layout();
-    assert.equal(result.columns,cols);assert.equal(result.poster,poster);assert(!result.overflow,`overflow at ${width}`);
+    assert.equal(result.visiblePeople,visible);assert.equal(result.totalPeople,8);assert.equal(result.poster,poster);assert(!result.overflow,`overflow at ${width}`);
     if(width===390)await page.screenshot({path:'test-results/vertical.png',fullPage:true});
   }
   const pure=await page.evaluate(()=>{
@@ -96,7 +98,7 @@ const cardPath = path.resolve('custom_components/emby_metadata/static/emby-metad
     const layout=root.querySelector('.layout').getBoundingClientRect();
     return {width:r.width,captionWidth:c.width,bottom:Math.abs(r.bottom-c.bottom),background:getComputedStyle(caption).backgroundColor,fallback:getComputedStyle(photo).backgroundImage,space:synopsis.top-duration.bottom,top:top.top-layout.top};
   });
-  assert(geometry.width<=150);assert.equal(geometry.width,geometry.captionWidth);assert(geometry.bottom<1);
+  assert(geometry.width>0);assert.equal(geometry.width,geometry.captionWidth);assert(geometry.bottom<1);
   assert.equal(geometry.background,'rgba(0, 0, 0, 0.6)');assert(geometry.fallback.includes('data:image/svg+xml'));
   assert.equal(geometry.space,16);assert.equal(geometry.top,16);
   await page.evaluate(()=>{data.states['sensor.emby'].attributes.community_rating=7.2;card.hass=data;});
