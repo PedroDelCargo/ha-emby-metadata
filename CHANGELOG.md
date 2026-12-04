@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0 — 2026-12-04
+
+- Increase the tagline font size and unify the year, runtime, estimated finish and playback time text sizes; keep the rating unchanged.
+- Increase title artwork's maximum width to 33.3% of the card.
+- Display all people supplied by Emby in one horizontally scrollable cast row, with six thumbnails visible on wide cards and three on small cards.
+- Create image entities for all cast members, adding more dynamically when Emby supplies a larger cast.
+
 ## 2.2.0 — 2026-12-03
 
 - Show a localized estimated playback finish time beside the total runtime, aligned with the remaining-time display.
