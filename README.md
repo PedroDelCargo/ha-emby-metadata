@@ -18,7 +18,7 @@ A Home Assistant integration for media playing on an Emby client, with an option
 - Responsive layout at 768 px, optional poster, proportional backdrop and title logo with text fallback.
 - Optional playback controls, elapsed/remaining time and progress, linked automatically to the matching Home Assistant Emby player.
 - Synopsis, rating, runtime, video, audio and subtitle information.
-- Director and up to five actors with photos and fallback portraits.
+- Director and all people supplied by Emby, displayed in a horizontally scrollable cast strip.
 - Animated sections: opening one collapses the others.
 - English, French, German and Spanish, following the Home Assistant language.
 - Images served by Home Assistant; the Emby API key stays on the server.
@@ -69,7 +69,7 @@ If the player is missing, start playback briefly, then go back to the server con
 3. The card resource is registered automatically when resources are managed through the UI. Reload the browser after restarting. For YAML-managed resources, add this URL as a **JavaScript module**:
 
 ```text
-/api/emby_metadata/emby-metadata-card.js?v=2.2.0
+/api/emby_metadata/emby-metadata-card.js?v=2.3.0
 ```
 
 In storage mode, the integration creates or updates its resource and removes duplicate entries for its exact endpoint. Existing manual entries at that endpoint are reused. Other URLs are left untouched. YAML resources still require manual updates, using the same URL and `type: module`. Removing or reloading an Emby client keeps the shared card resource.
@@ -114,11 +114,11 @@ During active playback, when a remaining duration is available, the card also sh
 The included Emby Metadata card is optional. The integration provides entities for each configured Emby client, so you can create your own presentation using Home Assistant cards that support those entities and attributes.
 
 - **Now Playing sensor:** the current title and attributes such as synopsis, genres, year, runtime, ratings, series/season/episode details, video/audio/subtitle information, director and actors.
-- **Image entities:** poster, backdrop, title logo, director portrait and five actor portraits, depending on the images available in Emby.
+- **Image entities:** poster, backdrop, title logo, director portrait and portraits for all people supplied by Emby, depending on the images available.
 
 Find these entities under **Settings → Devices & services → Emby Metadata**, then open the relevant client device. Inspect the sensor attributes in **Developer tools → States**. Entity IDs depend on your installation; use the IDs shown in your own Home Assistant.
 
-The sensor also exposes `poster_entity`, `backdrop_entity` and `logo_entity`. When people are available, `director` and the entries in `actors` contain their names, roles and `image_entity` references. Metadata depends on what Emby supplies, and image entities may be unavailable when no matching image exists.
+The sensor also exposes `poster_entity`, `backdrop_entity` and `logo_entity`. When people are available, `director` and the entries in `actors` contain their names, roles and `image_entity` references. All people supplied by Emby appear in a single horizontally scrollable row, with six thumbnails visible on wide screens and three on small screens. Metadata depends on what Emby supplies, and image entities may be unavailable when no matching image exists.
 
 ## Refresh intervals
 
