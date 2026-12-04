@@ -12,7 +12,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import CONF_DEVICE_ID, CONF_DEVICE_NAME, DOMAIN
 from .coordinator import EmbyCoordinator
-from .metadata import people, hdr_value
+from .metadata import displayed_people, hdr_value
 
 
 def ticks_to_minutes(ticks) -> int | None:
@@ -41,29 +41,19 @@ def selected_stream(item: dict, kind: str, index=None) -> dict:
 
 
 def people_metadata(item: dict) -> tuple[dict | None, list[dict]]:
-    """Extract director and five principal actors, including image metadata."""
-    director = None
-    actors: list[dict] = []
+    """Extract the director and all remaining Emby people with image metadata."""
+    director, cast = displayed_people(item)
 
-    for person in people(item):
-        name = person.get("Name")
-        if not name:
-            continue
-
-        person_type = str(person.get("Type") or "").lower()
-        data = {
+    def serialize(person):
+        return {
             "id": person.get("Id"),
-            "name": name,
+            "name": person.get("Name"),
             "role": person.get("Role"),
+            "type": person.get("Type"),
             "image_tag": person.get("PrimaryImageTag"),
         }
 
-        if person_type == "director" and director is None:
-            director = data
-        elif person_type == "actor" and len(actors) < 5:
-            actors.append(data)
-
-    return director, actors
+    return serialize(director) if director else None, [serialize(person) for person in cast]
 
 
 def device_info(entry: ConfigEntry, coordinator: EmbyCoordinator) -> DeviceInfo:
@@ -169,13 +159,12 @@ class EmbyNowPlayingSensor(CoordinatorEntity[EmbyCoordinator], SensorEntity):
 
         actors_out = []
         for index, actor in enumerate(actors, start=1):
-            actors_out.append(
-                {
-                    "name": actor["name"],
-                    "role": actor.get("role"),
-                    "image_entity": entity_id(f"actor_{index}"),
-                }
-            )
+            role = actor.get("role") or (actor.get("type", "").replace("_", " ").title() if actor.get("type") != "actor" else None)
+            actors_out.append({
+                "name": actor["name"],
+                "role": role,
+                "image_entity": entity_id(f"actor_{index}"),
+            })
 
         attrs.update(
             {
