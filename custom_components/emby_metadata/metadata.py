@@ -4,7 +4,7 @@ ITEM_FIELDS = frozenset("Id Name Type OriginalTitle Tagline Taglines ProductionY
 
 
 def people(item):
-    """Keep named people in a stable order, with identical slots in all entities."""
+    """Keep every named person in Emby's stable order."""
     result, seen = [], set()
     for person in item.get("People") or []:
         if not isinstance(person, dict) or not person.get("Name"):
@@ -13,11 +13,18 @@ def people(item):
         if kind in {"gueststar", "guest star"}:
             kind = "actor"
         key = (kind, str(person.get("Id") or person["Name"]))
-        if kind not in {"actor", "director"} or key in seen:
+        if not kind or key in seen:
             continue
         seen.add(key)
         result.append({k: person.get(k) for k in ("Id", "Name", "Role", "PrimaryImageTag")} | {"Type": kind})
     return result
+
+
+def displayed_people(item):
+    """Return the primary director and all remaining Emby people."""
+    entries = people(item)
+    director = next((person for person in entries if person["Type"] == "director"), None)
+    return director, [person for person in entries if person is not director]
 
 
 def normalize_item(current, details=None, series=None, season=None, media_source_id=None):
@@ -39,7 +46,7 @@ def normalize_item(current, details=None, series=None, season=None, media_source
         item["SeriesName"] = item.get("SeriesName") or series.get("Name")
         for field in ("Overview", "Genres", "OfficialRating"):
             item[field] = item.get(field) or season.get(field) or series.get(field)
-    # Episode director wins; series cast supplements incomplete episode credits.
+    # Episode credits take precedence; season and series people fill gaps.
     merged = people(item)
     for parent in (season, series):
         merged = people({"People": merged + people(parent)})
@@ -79,11 +86,11 @@ def image_source(item, kind):
         return None
     if kind in {"poster", "backdrop", "logo"}:
         return (item.get("_images") or image_sources(item)).get(kind)
-    entries = people(item)
+    director, cast = displayed_people(item)
     if kind == "director":
-        selected = next((p for p in entries if p["Type"] == "director"), None)
+        selected = director
     elif kind.startswith("actor_") and kind[6:].isdigit():
-        actors = [p for p in entries if p["Type"] == "actor"][:5]
+        actors = cast
         index = int(kind[6:]) - 1
         selected = actors[index] if 0 <= index < len(actors) else None
     else:
