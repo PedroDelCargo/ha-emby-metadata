@@ -145,7 +145,7 @@ class Tests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(metadata.image_source(item,'actor_2')[0],'g')
         self.assertEqual(metadata.image_source(item,'actor_3')[0],'p')
         self.assertEqual(len(sensor.people_metadata(item)[1]),9)
-        self.assertEqual(sensor.people_metadata(item)[1][2]['role'],'Producer')
+        self.assertEqual(sensor.people_metadata(item)[1][2]['type'],'producer')
 
     def test_selected_streams_disabled_and_defaults(self):
         item={'MediaStreams':[{'Type':'Subtitle','Index':1},{'Type':'Subtitle','Index':3,'IsDefault':True}]}
