@@ -69,7 +69,7 @@ Si le lecteur n’apparaît pas, lancez brièvement une lecture, puis revenez à
 3. La ressource de la carte est enregistrée automatiquement lorsque les ressources sont gérées par l’interface. Rechargez le navigateur après le redémarrage. Pour les ressources gérées en YAML, ajoutez cette URL comme **module JavaScript** :
 
 ```text
-/api/emby_metadata/emby-metadata-card.js?v=2.2.0
+/api/emby_metadata/emby-metadata-card.js?v=2.3.0
 ```
 
 En mode stockage, l’intégration crée ou met à jour sa ressource et supprime les doublons correspondant exactement à son adresse. Les entrées manuelles existantes à cette adresse sont réutilisées. Les autres URL ne sont pas modifiées. Les ressources YAML nécessitent toujours une mise à jour manuelle, avec la même URL et `type: module`. Supprimer ou recharger un client Emby conserve la ressource partagée de la carte.
@@ -118,7 +118,7 @@ La carte Emby Metadata fournie est facultative. L’intégration crée des entit
 
 Retrouvez ces entités dans **Paramètres → Appareils et services → Emby Metadata**, puis ouvrez l’appareil correspondant au client. Consultez les attributs du capteur dans **Outils de développement → États**. Les identifiants d’entités dépendent de votre installation : utilisez ceux affichés dans votre Home Assistant.
 
-Le capteur expose aussi `poster_entity`, `backdrop_entity` et `logo_entity`. Lorsque des personnes sont disponibles, `director` et les entrées de `actors` contiennent leurs noms, rôles et références `image_entity`. Les métadonnées dépendent des informations fournies par Emby ; les entités images peuvent être indisponibles lorsqu’aucune image correspondante n’existe.
+Le capteur expose aussi `poster_entity`, `backdrop_entity` et `logo_entity`. Lorsque des personnes sont disponibles, `director` et les entrées de `actors` contiennent leurs noms, rôles et références `image_entity`. Toute la distribution fournie par Emby est affichée sur une ligne défilante, avec six vignettes visibles sur grand écran et trois sur petit écran. Les métadonnées dépendent des informations fournies par Emby ; les entités images peuvent être indisponibles lorsqu’aucune image correspondante n’existe.
 
 ## Délais de vérification
 
