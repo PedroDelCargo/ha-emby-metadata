@@ -144,7 +144,7 @@ class Tests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(metadata.image_source(item,'actor_1')[0],'a')
         self.assertEqual(metadata.image_source(item,'actor_2')[0],'g')
         self.assertEqual(metadata.image_source(item,'actor_3')[0],'p')
-        self.assertEqual(len(sensor.people_metadata(item)[1]),8)
+        self.assertEqual(len(sensor.people_metadata(item)[1]),9)
         self.assertEqual(sensor.people_metadata(item)[1][2]['role'],'Producer')
 
     def test_selected_streams_disabled_and_defaults(self):
