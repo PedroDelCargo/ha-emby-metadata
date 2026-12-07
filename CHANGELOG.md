@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.1 — 2026-12-07
+
+- Fix image platform setup when no media is playing during Home Assistant startup.
+
 ## 2.3.0 — 2026-12-04
 
 - Increase the tagline font size and unify the year, runtime, estimated finish and playback time text sizes; keep the rating unchanged.

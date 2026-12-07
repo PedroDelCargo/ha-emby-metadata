@@ -1,3 +1,9 @@
+## Image setup fix
+
+Fix startup when the selected Emby client is idle and has no current item. Image and cast entities now initialize safely and become available when playback begins.
+
+**Upgrade:** update from the Home Assistant Marketplace, restart Home Assistant and reload your dashboard.
+
 ## Card typography, title artwork and cast
 
 The tagline is slightly larger. The year, total runtime, estimated finish time, elapsed playback time and remaining playback time use the same font size. The rating is unchanged.

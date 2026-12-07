@@ -6,6 +6,8 @@ ITEM_FIELDS = frozenset("Id Name Type OriginalTitle Tagline Taglines ProductionY
 def people(item):
     """Keep every named person in Emby's stable order."""
     result, seen = [], set()
+    if not isinstance(item, dict):
+        return result
     for person in item.get("People") or []:
         if not isinstance(person, dict) or not person.get("Name"):
             continue

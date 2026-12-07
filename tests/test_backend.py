@@ -137,6 +137,8 @@ class Tests(unittest.IsolatedAsyncioTestCase):
         self.assertNotIn('CommunityRating',item)
 
     def test_people_slots_skip_nameless_deduplicate_and_guest(self):
+        self.assertEqual(metadata.people(None), [])
+        self.assertEqual(metadata.displayed_people(None), (None, []))
         extra=[{'Name':f'Actor {i}','Id':f'a{i}','Type':'Actor','PrimaryImageTag':f't{i}'} for i in range(2,8)]
         producer={'Name':'Producer','Id':'p','Type':'Producer'}
         item=metadata.normalize_item({'People':[{'Id':'bad','Type':'Actor'},ACTOR,ACTOR,{'Name':'Guest','Id':'g','Type':'GuestStar'},producer,*extra]})
