@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.2 — 2026-12-08
+
+- Keep the estimated finish time visible during playback pauses and refresh it as wall-clock time advances.
+- Match the tagline font size and line height to the year.
+
 ## 2.3.1 — 2026-12-07
 
 - Fix image platform setup when no media is playing during Home Assistant startup.

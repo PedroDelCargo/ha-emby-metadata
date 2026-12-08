@@ -1,4 +1,4 @@
-/* Emby Metadata Card - Home Assistant custom card - V2.3.0 */
+/* Emby Metadata Card - Home Assistant custom card - V2.3.2 */
 
 // Card translations are bundled to keep the standalone JS self-contained.
 // Edit frontend/translations/<language>.json, then run scripts/build_card.py.
@@ -749,7 +749,7 @@ class EmbyMetadataCard extends HTMLElement {
   }
 
   _updatePlayer() {
-    const stopTimer = () => { clearTimeout(this._playerTimer); this._playerTimer = null; };
+    const stopTimer = () => { clearTimeout(this._playerTimer); this._playerTimer = null; this._playerTimerMode = null; };
     const slot = this.shadowRoot?.querySelector(".player-slot");
     if (!slot) { stopTimer(); return; }
     const estimatedEnd = this.shadowRoot.querySelector(".estimated-end");
@@ -776,7 +776,7 @@ class EmbyMetadataCard extends HTMLElement {
     if (Number.isFinite(duration)) position = Math.min(duration, position);
     const remaining = duration - position;
     if (estimatedEnd) {
-      estimatedEnd.hidden = !playing || !Number.isFinite(remaining) || remaining < 0;
+      estimatedEnd.hidden = !active || !Number.isFinite(remaining) || remaining < 0;
       if (!estimatedEnd.hidden) {
         estimatedEnd.textContent = this._estimatedEndTime(remaining);
         estimatedEnd.title = estimatedEnd.textContent;
@@ -805,12 +805,19 @@ class EmbyMetadataCard extends HTMLElement {
     const error = slot.querySelector(".player-error");
     error.hidden = !this._playerError;
     error.textContent = this._playerError ? this._t("player_command_failed") : "";
-    if (this.isConnected && !document.hidden && this._playerVisible && playing && Number.isFinite(position)) {
-      // HA updates must not postpone an already scheduled clock tick.
+    const timerMode = playing ? "playing" : "paused";
+    if (this._playerTimerMode && this._playerTimerMode !== timerMode) stopTimer();
+    if (this.isConnected && !document.hidden && this._playerVisible && active && Number.isFinite(remaining) && remaining >= 0) {
+      // Tick each second while playing and each minute while paused so the
+      // estimated finish follows wall-clock time even when playback is frozen.
       if (this._playerTimer == null) {
-        const delay = Math.max(50, 1000 - (position * 1000 % 1000) + 15);
+        const delay = playing
+          ? Math.max(50, 1000 - (position * 1000 % 1000) + 15)
+          : Math.max(50, 60_000 - (Date.now() % 60_000) + 15);
+        this._playerTimerMode = timerMode;
         this._playerTimer = setTimeout(() => {
           this._playerTimer = null;
+          this._playerTimerMode = null;
           this._updatePlayer();
         }, delay);
       }
@@ -926,8 +933,8 @@ class EmbyMetadataCard extends HTMLElement {
       }
 
       .tagline {
-        font-size: 1.05rem;
-        line-height: 1.35;
+        font-size: .95rem;
+        line-height: 1.45;
         color: #c5c5c5;
       }
 

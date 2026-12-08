@@ -1,3 +1,9 @@
+## Playback finish time and tagline
+
+Keep the estimated finish time visible while the Emby player is paused. It updates as the clock advances while the remaining playback time stays fixed. The tagline now uses the same font size and line height as the year.
+
+**Upgrade:** update through the Home Assistant Marketplace, restart Home Assistant and reload your dashboard.
+
 ## Image setup fix
 
 Fix startup when the selected Emby client is idle and has no current item. Image and cast entities now initialize safely and become available when playback begins.

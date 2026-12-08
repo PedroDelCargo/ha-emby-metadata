@@ -19,6 +19,7 @@ customElements.define('ha-icon', class extends HTMLElement {static get observedA
  config(true);assert(!q('.player-slot').hidden,'Player automatically associated');
  assert(q('.player-elapsed').textContent==='18:16','Elapsed position');
  assert(q('.player-remaining').textContent==='−1:22:44','Remaining position');
+ assert(!q('.estimated-end').hidden,'Estimated finish stays visible while paused');
  const original=q('.card'), logo=q('.title-logo');
  player.attributes.media_position=1100;card.hass=data;
  assert(q('.card')===original && q('.title-logo')===logo,'Position updates preserve card and images');
@@ -32,7 +33,7 @@ customElements.define('ha-icon', class extends HTMLElement {static get observedA
  await card._playerCommand('toggle');assert(calls.at(-1)[1]==='media_pause','Playing toggle pauses');
  assert(q('.player-elapsed').textContent==='18:25','Playing position interpolated');
  player.state='paused';delete player.attributes.media_position_updated_at;card.hass=data;
- assert(!card._playerTimer,'Paused timer stopped');
+ assert(card._playerTimer,'Paused estimate refresh is scheduled');
  player.attributes.supported_features=0;card.hass=data;
  assert([...card.shadowRoot.querySelectorAll('.player-buttons button')].every(b=>b.disabled),'Unsupported commands disabled');
  player.attributes.supported_features=1|16|32|4096|16384;
